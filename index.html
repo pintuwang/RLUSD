@@ -49,6 +49,10 @@
             <span>Latest ▶</span>
         </div>
     </div>
+    <div class="legend">
+        <span><span class="legend-dot" style="background:red;"></span> Current all-time high</span>
+        <span><span class="legend-dot" style="background:hotpink;"></span> Previous all-time highs</span>
+    </div>
     <canvas id="supplyChart"></canvas>
     <h2>Supply Change Log</h2>
     <div class="legend">
@@ -80,6 +84,23 @@
             const tableInfo = document.getElementById('tableInfo');
             const tableWrapper = document.querySelector('.table-wrapper');
 
+            // All-time-high (ATH) markers, computed across the full history so the
+            // result does not depend on the slider window.
+            // 'pink' = a day that set a new ATH but has since been beaten;
+            // 'red'  = the most recent ATH (only one at any time).
+            const athStatus = new Array(allData.length).fill(null);
+            let runningMax = allData[0].supply;
+            let lastAthIdx = -1;
+            for (let i = 1; i < allData.length; i++) {
+                if (allData[i].supply > runningMax) {
+                    runningMax = allData[i].supply;
+                    athStatus[i] = 'pink';
+                    lastAthIdx = i;
+                }
+            }
+            if (lastAthIdx >= 0) athStatus[lastAthIdx] = 'red';
+            let windowStart = 0;
+
             const maxStart = Math.max(0, allData.length - WINDOW_SIZE);
             slider.min = 0;
             slider.max = maxStart;
@@ -88,8 +109,35 @@
             const ctx = document.getElementById('supplyChart').getContext('2d');
             const chart = new Chart(ctx, {
                 type: 'line',
-                data: { labels: [], datasets: [{ label: 'RLUSD Total Supply', data: [], borderColor: 'blue', fill: false }] },
+                data: { labels: [], datasets: [{
+                    label: 'RLUSD Total Supply',
+                    data: [],
+                    borderColor: 'blue',
+                    fill: false,
+                    pointBackgroundColor: c => {
+                        const st = athStatus[windowStart + c.dataIndex];
+                        return st === 'red' ? 'red' : st === 'pink' ? 'hotpink' : 'rgba(0,0,255,0.1)';
+                    },
+                    pointBorderColor: c => {
+                        const st = athStatus[windowStart + c.dataIndex];
+                        return st === 'red' ? 'red' : st === 'pink' ? 'hotpink' : 'blue';
+                    },
+                    pointRadius: c => {
+                        const st = athStatus[windowStart + c.dataIndex];
+                        return st === 'red' ? 6 : st === 'pink' ? 4 : 3;
+                    }
+                }] },
                 options: {
+                    plugins: {
+                        tooltip: {
+                            callbacks: {
+                                afterLabel: c => {
+                                    const st = athStatus[windowStart + c.dataIndex];
+                                    return st === 'red' ? 'Current all-time high' : st === 'pink' ? 'Previous all-time high' : '';
+                                }
+                            }
+                        }
+                    },
                     scales: {
                         x: { title: { display: true, text: 'Date' } },
                         y: {
@@ -155,6 +203,7 @@
 
             function render() {
                 const startIdx = parseInt(slider.value);
+                windowStart = startIdx;
                 const windowData = getWindow(startIdx);
                 updateChart(windowData);
                 updateTable();
