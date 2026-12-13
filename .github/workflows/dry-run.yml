@@ -1,0 +1,46 @@
+name: Dry run (chain fetch, no commit)
+
+# Temporary: proves the new fetch scripts work from GitHub's runners before
+# merging. Commits nothing and deploys nothing. Delete before merge.
+on:
+  push:
+    branches: ['claude/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Supply (total + per chain)
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: |
+          node fetch-supply.js
+          node -e 'const r=require("./data.json").at(-1);console.log(JSON.stringify(r,null,1))'
+      - name: Integrity (Rule 0)
+        run: node verify-integrity.js
+      - name: Volume (yesterday, UTC)
+        env:
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+        run: |
+          node fetch-volume.js
+          D=$(date -u -d yesterday +%F)
+          node -e 'const v=require("./volume.json")[process.argv[1]];console.log(JSON.stringify(v,null,1));if(!v||v.xrpl_volume==null||v.eth_volume==null){console.error("::error::volume missing for a chain");process.exit(1)}' "$D"
+      - name: Status
+        if: always()
+        run: cat status-supply.json status-volume.json || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dry-run-output
+          path: |
+            data.json
+            volume.json
+            status-*.json
