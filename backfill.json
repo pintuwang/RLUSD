@@ -1,0 +1,8610 @@
+{
+ "meta": {
+  "source": "https://stablecoins.llama.fi/stablecoin/250",
+  "stablecoin_id": 250,
+  "generated_at": "2026-12-13T12:38:29.217Z",
+  "date_range": [
+   "2024-08-23",
+   "2026-12-13"
+  ],
+  "points": 823,
+  "chain_first_dates": {
+   "OP Mainnet": "2026-11-07",
+   "Ethereum": "2024-08-23",
+   "Ink": "2026-11-07",
+   "XRPL": "2025-04-02",
+   "Base": "2026-11-07",
+   "Unichain": "2026-11-07"
+  },
+  "note": "Per-chain circulating supply from DefiLlama, daily at 00:00 UTC. null = chain not yet covered by DefiLlama (unknown), not zero.",
+  "overlap": {
+   "days": 641,
+   "max_abs_pct": 30.265,
+   "median_abs_pct": 0,
+   "days_with_complete_chain_split": 620,
+   "max_abs_pct_complete": 20.518,
+   "median_abs_pct_complete": 0,
+   "flag_threshold_pct": 3,
+   "flagged_days": [
+    {
+     "date": "2025-03-12",
+     "stored": 134992872,
+     "defillama": 94137693,
+     "pct": -30.265,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-13",
+     "stored": 134992872,
+     "defillama": 94137693,
+     "pct": -30.265,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-14",
+     "stored": 134992872,
+     "defillama": 94137693,
+     "pct": -30.265,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-15",
+     "stored": 141492872,
+     "defillama": 100637693,
+     "pct": -28.874,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-16",
+     "stored": 141492872,
+     "defillama": 100637693,
+     "pct": -28.874,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-17",
+     "stored": 141492872,
+     "defillama": 100637693,
+     "pct": -28.874,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-18",
+     "stored": 169692872,
+     "defillama": 125637693,
+     "pct": -25.962,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-19",
+     "stored": 169692686,
+     "defillama": 125637600,
+     "pct": -25.962,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-20",
+     "stored": 169692686,
+     "defillama": 125637600,
+     "pct": -25.962,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-21",
+     "stored": 169692686,
+     "defillama": 125637600,
+     "pct": -25.962,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-22",
+     "stored": 176692686,
+     "defillama": 132637600,
+     "pct": -24.933,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-23",
+     "stored": 176692686,
+     "defillama": 132637600,
+     "pct": -24.933,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-24",
+     "stored": 176692686,
+     "defillama": 132637600,
+     "pct": -24.933,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-25",
+     "stored": 176692686,
+     "defillama": 132637600,
+     "pct": -24.933,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-26",
+     "stored": 176692686,
+     "defillama": 132637600,
+     "pct": -24.933,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-27",
+     "stored": 176692686,
+     "defillama": 132637600,
+     "pct": -24.933,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-28",
+     "stored": 176692686,
+     "defillama": 132637600,
+     "pct": -24.933,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-29",
+     "stored": 193692686,
+     "defillama": 149637600,
+     "pct": -22.745,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-30",
+     "stored": 193692686,
+     "defillama": 149637600,
+     "pct": -22.745,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-03-31",
+     "stored": 193692686,
+     "defillama": 149637600,
+     "pct": -22.745,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-04-01",
+     "stored": 243692686,
+     "defillama": 199637600,
+     "pct": -18.078,
+     "defillama_total_complete": false
+    },
+    {
+     "date": "2025-04-02",
+     "stored": 243692686,
+     "defillama": 293692686,
+     "pct": 20.518,
+     "defillama_total_complete": true
+    },
+    {
+     "date": "2026-05-20",
+     "stored": 1640386875,
+     "defillama": 1748290634,
+     "pct": 6.578,
+     "defillama_total_complete": true
+    }
+   ]
+  }
+ },
+ "points": [
+  {
+   "date": "2024-08-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 200,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-08-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 200,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-08-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 200,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-08-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 200,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-08-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 200,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-08-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 200,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-18",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 65,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-19",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 65,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-20",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 65,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-21",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 142,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-22",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 142,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 78,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 78,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 513,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 6028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 6028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 56028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-29",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 356028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-09-30",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 956028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-01",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 1356028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-02",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 2006028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-03",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 2556028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-04",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556028,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-05",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12555923,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-06",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556313,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-07",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556701,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-08",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556581,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-09",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556581,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-10",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556456,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-11",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556577,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-12",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556437,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-13",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 12556437,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-14",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 20556292,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-15",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 26556142,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-16",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 44555987,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-17",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48560887,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-18",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48560727,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-19",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48560562,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-20",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48560392,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-21",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48560392,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-22",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48560037,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48559852,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48559612,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48559417,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48609217,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48709012,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48709012,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-29",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48708802,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-30",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48708587,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-10-31",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48708367,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-01",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48708142,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-02",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707912,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-03",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707677,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-04",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707677,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-05",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-06",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-07",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-08",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-09",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-10",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-11",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-12",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-13",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-14",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-15",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 48707192,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-16",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191328,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-17",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191328,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-18",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191328,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-19",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191328,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-20",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191078,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-21",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191078,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-22",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191078,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34191078,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34190818,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34190818,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34190818,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 34190818,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 101727,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-29",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 101727,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-11-30",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 1607,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-01",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 1607,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-02",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 1607,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-03",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 40161130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-04",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-05",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-06",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-07",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-08",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-09",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-10",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-11",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-12",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 41761130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-13",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 52900130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-14",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 52900130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-15",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 52900130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-16",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 52900130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-17",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 52900130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-18",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 53100130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-19",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 53200130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-20",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 53200130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-21",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 53200130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-22",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 53200130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 53200130,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 54602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-29",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-30",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2024-12-31",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-01",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-02",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-03",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-04",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-05",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-06",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-07",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 57602318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-08",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 58823318,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-09",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-10",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-11",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-12",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-13",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-14",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-15",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-16",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 61823275,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-17",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 67001501,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-18",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 67001501,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-19",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 67001501,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-20",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 67001501,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-21",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 67352501,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-22",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 69852502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 69952502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 69952502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 71152502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 71152502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 71152502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 71152502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-29",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 71152502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-30",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 74352502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-01-31",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 74352502,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-01",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 79912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-02",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 79912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-03",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 79912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-04",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 79912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-05",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 79912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-06",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 79912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-07",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 80912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-08",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 82912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-09",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 82912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-10",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 82912633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-11",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-12",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-13",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-14",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-15",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-16",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-17",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-18",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-19",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-20",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 83337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-21",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 85337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-22",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 85337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 85337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 85337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 85337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 85337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 85337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-02-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 89337633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-01",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 91837633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-02",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 91837633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-03",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 91837633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-04",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 91837633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-05",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 91837633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-06",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 91837633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-07",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 91837633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-08",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 94137633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-09",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 94137633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-10",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 94137633,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-11",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 94137663,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-12",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 94137693,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-13",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 94137693,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-14",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 94137693,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-15",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 100637693,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-16",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 100637693,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-17",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 100637693,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-18",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 125637693,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-19",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 125637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-20",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 125637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-21",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 125637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-22",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 132637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-23",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 132637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-24",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 132637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-25",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 132637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-26",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 132637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-27",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 132637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-28",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 132637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-29",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 149637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-30",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 149637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-03-31",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 149637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-01",
+   "total": null,
+   "xrpl": null,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": null,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-02",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-03",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-04",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-05",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-06",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-07",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-08",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-09",
+   "total": 293692686,
+   "xrpl": 94055086,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-10",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-11",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-12",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-13",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-14",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-15",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-16",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-17",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-18",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-19",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-20",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-21",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-22",
+   "total": 294042712,
+   "xrpl": 94405112,
+   "ethereum": 199637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 32.106,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-23",
+   "total": 294042712,
+   "xrpl": 82405112,
+   "ethereum": 211637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 28.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-24",
+   "total": 294042712,
+   "xrpl": 82405112,
+   "ethereum": 211637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 28.025,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-25",
+   "total": 294042712,
+   "xrpl": 55405112,
+   "ethereum": 238637600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.843,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-26",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-27",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-28",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-29",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-04-30",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-01",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-02",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-03",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-04",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-05",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-06",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-07",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-08",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-09",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-10",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-11",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-12",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-13",
+   "total": 317042712,
+   "xrpl": 66905112,
+   "ethereum": 250137600,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-14",
+   "total": 317042486,
+   "xrpl": 66905112,
+   "ethereum": 250137374,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.103,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-15",
+   "total": 313042487,
+   "xrpl": 66905112,
+   "ethereum": 246137375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.373,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-16",
+   "total": 313042487,
+   "xrpl": 66905112,
+   "ethereum": 246137375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.373,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-17",
+   "total": 313042487,
+   "xrpl": 66905112,
+   "ethereum": 246137375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.373,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-18",
+   "total": 313042487,
+   "xrpl": 66905112,
+   "ethereum": 246137375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.373,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-19",
+   "total": 313042487,
+   "xrpl": 66905112,
+   "ethereum": 246137375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.373,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-20",
+   "total": 313042372,
+   "xrpl": 66904997,
+   "ethereum": 246137375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.373,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-21",
+   "total": 313042372,
+   "xrpl": 66904997,
+   "ethereum": 246137375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.373,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-22",
+   "total": 310542372,
+   "xrpl": 66904997,
+   "ethereum": 243637375,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.545,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-23",
+   "total": 310543072,
+   "xrpl": 66905097,
+   "ethereum": 243637975,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.545,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-24",
+   "total": 310543072,
+   "xrpl": 66905097,
+   "ethereum": 243637975,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.545,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-25",
+   "total": 310543072,
+   "xrpl": 66905097,
+   "ethereum": 243637975,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.545,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-26",
+   "total": 310543072,
+   "xrpl": 66905097,
+   "ethereum": 243637975,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.545,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-27",
+   "total": 310543072,
+   "xrpl": 66905097,
+   "ethereum": 243637975,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.545,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-28",
+   "total": 309043443,
+   "xrpl": 66905207,
+   "ethereum": 242138236,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.649,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-29",
+   "total": 309043794,
+   "xrpl": 66905611,
+   "ethereum": 242138183,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.649,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-30",
+   "total": 309043794,
+   "xrpl": 66905611,
+   "ethereum": 242138183,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.649,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-05-31",
+   "total": 309043794,
+   "xrpl": 66905611,
+   "ethereum": 242138183,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.649,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-01",
+   "total": 309043794,
+   "xrpl": 66905611,
+   "ethereum": 242138183,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.649,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-02",
+   "total": 309043794,
+   "xrpl": 66905611,
+   "ethereum": 242138183,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.649,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-03",
+   "total": 309043794,
+   "xrpl": 60905611,
+   "ethereum": 248138183,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.708,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-04",
+   "total": 333743794,
+   "xrpl": 60905511,
+   "ethereum": 272838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.249,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-05",
+   "total": 369743794,
+   "xrpl": 60905511,
+   "ethereum": 308838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.472,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-06",
+   "total": 381743794,
+   "xrpl": 60905511,
+   "ethereum": 320838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.955,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-07",
+   "total": 381743694,
+   "xrpl": 60905411,
+   "ethereum": 320838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.955,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-08",
+   "total": 381743694,
+   "xrpl": 60905411,
+   "ethereum": 320838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.955,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-09",
+   "total": 381743694,
+   "xrpl": 60905411,
+   "ethereum": 320838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.955,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-10",
+   "total": 388743694,
+   "xrpl": 60905411,
+   "ethereum": 327838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.667,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-11",
+   "total": 393743694,
+   "xrpl": 65905411,
+   "ethereum": 327838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.738,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-12",
+   "total": 413743694,
+   "xrpl": 85905411,
+   "ethereum": 327838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.763,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-13",
+   "total": 413743694,
+   "xrpl": 85905411,
+   "ethereum": 327838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.763,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-14",
+   "total": 405743694,
+   "xrpl": 65905411,
+   "ethereum": 339838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.243,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-15",
+   "total": 405743694,
+   "xrpl": 65905411,
+   "ethereum": 339838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.243,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-16",
+   "total": 405743694,
+   "xrpl": 65905411,
+   "ethereum": 339838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.243,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-17",
+   "total": 405743694,
+   "xrpl": 65905411,
+   "ethereum": 339838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.243,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-18",
+   "total": 405743694,
+   "xrpl": 65905411,
+   "ethereum": 339838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.243,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-19",
+   "total": 415743694,
+   "xrpl": 65905411,
+   "ethereum": 349838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.852,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-20",
+   "total": 415743694,
+   "xrpl": 65905411,
+   "ethereum": 349838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.852,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-21",
+   "total": 428743694,
+   "xrpl": 65905411,
+   "ethereum": 362838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.372,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-22",
+   "total": 428743694,
+   "xrpl": 65905411,
+   "ethereum": 362838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.372,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-23",
+   "total": 428743694,
+   "xrpl": 65905411,
+   "ethereum": 362838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.372,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-24",
+   "total": 428743694,
+   "xrpl": 65905411,
+   "ethereum": 362838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.372,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-25",
+   "total": 428743694,
+   "xrpl": 65905411,
+   "ethereum": 362838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.372,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-26",
+   "total": 428743694,
+   "xrpl": 65905411,
+   "ethereum": 362838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.372,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-27",
+   "total": 440743694,
+   "xrpl": 65905411,
+   "ethereum": 374838283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 14.953,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-28",
+   "total": 455243694,
+   "xrpl": 65905411,
+   "ethereum": 389338283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 14.477,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-29",
+   "total": 455243694,
+   "xrpl": 65905411,
+   "ethereum": 389338283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 14.477,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-06-30",
+   "total": 455243694,
+   "xrpl": 65905411,
+   "ethereum": 389338283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 14.477,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-01",
+   "total": 455243694,
+   "xrpl": 65905411,
+   "ethereum": 389338283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 14.477,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-02",
+   "total": 455243694,
+   "xrpl": 65905411,
+   "ethereum": 389338283,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 14.477,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-03",
+   "total": 469243639,
+   "xrpl": 65905411,
+   "ethereum": 403338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 14.045,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-04",
+   "total": 485243639,
+   "xrpl": 65905411,
+   "ethereum": 419338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.582,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-05",
+   "total": 485243639,
+   "xrpl": 65905411,
+   "ethereum": 419338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.582,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-06",
+   "total": 485243639,
+   "xrpl": 65905411,
+   "ethereum": 419338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.582,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-07",
+   "total": 485243639,
+   "xrpl": 65905411,
+   "ethereum": 419338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.582,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-08",
+   "total": 485243639,
+   "xrpl": 65905411,
+   "ethereum": 419338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.582,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-09",
+   "total": 501243639,
+   "xrpl": 65905411,
+   "ethereum": 435338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.148,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-10",
+   "total": 501243639,
+   "xrpl": 65905411,
+   "ethereum": 435338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.148,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-11",
+   "total": 501243639,
+   "xrpl": 65905411,
+   "ethereum": 435338228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.148,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-12",
+   "total": 517743639,
+   "xrpl": 65905411,
+   "ethereum": 451838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.729,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-13",
+   "total": 517743639,
+   "xrpl": 65905411,
+   "ethereum": 451838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.729,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-14",
+   "total": 517743639,
+   "xrpl": 65905411,
+   "ethereum": 451838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.729,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-15",
+   "total": 517743639,
+   "xrpl": 65905411,
+   "ethereum": 451838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.729,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-16",
+   "total": 517743639,
+   "xrpl": 65905411,
+   "ethereum": 451838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.729,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-17",
+   "total": 517743524,
+   "xrpl": 65905296,
+   "ethereum": 451838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.729,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-18",
+   "total": 517743524,
+   "xrpl": 65905296,
+   "ethereum": 451838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.729,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-19",
+   "total": 527743524,
+   "xrpl": 65905296,
+   "ethereum": 461838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.488,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-20",
+   "total": 527743524,
+   "xrpl": 65905296,
+   "ethereum": 461838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.488,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-21",
+   "total": 527743524,
+   "xrpl": 65905296,
+   "ethereum": 461838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.488,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-22",
+   "total": 532743524,
+   "xrpl": 65905296,
+   "ethereum": 466838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.371,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-23",
+   "total": 532743524,
+   "xrpl": 65905296,
+   "ethereum": 466838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.371,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-24",
+   "total": 557743524,
+   "xrpl": 65905296,
+   "ethereum": 491838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.816,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-25",
+   "total": 557743524,
+   "xrpl": 65905296,
+   "ethereum": 491838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.816,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-26",
+   "total": 577743524,
+   "xrpl": 65905296,
+   "ethereum": 511838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.407,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-27",
+   "total": 577743524,
+   "xrpl": 65905296,
+   "ethereum": 511838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.407,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-28",
+   "total": 577743524,
+   "xrpl": 65905296,
+   "ethereum": 511838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.407,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-29",
+   "total": 577743524,
+   "xrpl": 65905296,
+   "ethereum": 511838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.407,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-30",
+   "total": 577743524,
+   "xrpl": 65905296,
+   "ethereum": 511838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.407,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-07-31",
+   "total": 577743524,
+   "xrpl": 65905296,
+   "ethereum": 511838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.407,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-01",
+   "total": 602743524,
+   "xrpl": 65905296,
+   "ethereum": 536838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.934,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-02",
+   "total": 602743524,
+   "xrpl": 65905296,
+   "ethereum": 536838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.934,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-03",
+   "total": 602743524,
+   "xrpl": 65905296,
+   "ethereum": 536838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.934,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-04",
+   "total": 602743524,
+   "xrpl": 65905296,
+   "ethereum": 536838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.934,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-05",
+   "total": 602743524,
+   "xrpl": 65905296,
+   "ethereum": 536838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.934,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-06",
+   "total": 612743524,
+   "xrpl": 65905296,
+   "ethereum": 546838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.756,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-07",
+   "total": 612743524,
+   "xrpl": 65905296,
+   "ethereum": 546838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.756,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-08",
+   "total": 620743524,
+   "xrpl": 65905296,
+   "ethereum": 554838228,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.617,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-09",
+   "total": 642743404,
+   "xrpl": 65905296,
+   "ethereum": 576838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.254,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-10",
+   "total": 642743404,
+   "xrpl": 65905296,
+   "ethereum": 576838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.254,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-11",
+   "total": 642743404,
+   "xrpl": 65905296,
+   "ethereum": 576838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.254,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-12",
+   "total": 642743404,
+   "xrpl": 85905296,
+   "ethereum": 556838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.365,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-13",
+   "total": 642743504,
+   "xrpl": 85905396,
+   "ethereum": 556838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.365,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-14",
+   "total": 642743504,
+   "xrpl": 85905396,
+   "ethereum": 556838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.365,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-15",
+   "total": 642743504,
+   "xrpl": 85905396,
+   "ethereum": 556838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.365,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-16",
+   "total": 666743504,
+   "xrpl": 85905396,
+   "ethereum": 580838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-17",
+   "total": 666743504,
+   "xrpl": 85905396,
+   "ethereum": 580838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-18",
+   "total": 666743504,
+   "xrpl": 85905396,
+   "ethereum": 580838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-19",
+   "total": 666743504,
+   "xrpl": 85905396,
+   "ethereum": 580838108,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-20",
+   "total": 666743259,
+   "xrpl": 85905271,
+   "ethereum": 580837988,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-21",
+   "total": 666743149,
+   "xrpl": 85905271,
+   "ethereum": 580837878,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-22",
+   "total": 666743149,
+   "xrpl": 85905271,
+   "ethereum": 580837878,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-23",
+   "total": 686743149,
+   "xrpl": 85905271,
+   "ethereum": 600837878,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.509,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-24",
+   "total": 686743149,
+   "xrpl": 85905271,
+   "ethereum": 600837878,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.509,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-25",
+   "total": 686743149,
+   "xrpl": 85905271,
+   "ethereum": 600837878,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.509,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-26",
+   "total": 687950756,
+   "xrpl": 85905271,
+   "ethereum": 602045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.487,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-27",
+   "total": 687950756,
+   "xrpl": 85905271,
+   "ethereum": 602045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.487,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-28",
+   "total": 687950756,
+   "xrpl": 85905271,
+   "ethereum": 602045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.487,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-29",
+   "total": 687950756,
+   "xrpl": 85905271,
+   "ethereum": 602045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.487,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-30",
+   "total": 701950756,
+   "xrpl": 85905271,
+   "ethereum": 616045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.238,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-08-31",
+   "total": 701950756,
+   "xrpl": 85905271,
+   "ethereum": 616045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.238,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-01",
+   "total": 701950756,
+   "xrpl": 85905271,
+   "ethereum": 616045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.238,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-02",
+   "total": 701950756,
+   "xrpl": 85905271,
+   "ethereum": 616045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.238,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-03",
+   "total": 711950756,
+   "xrpl": 85905271,
+   "ethereum": 626045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.066,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-04",
+   "total": 709950756,
+   "xrpl": 85905271,
+   "ethereum": 624045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.1,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-05",
+   "total": 709950756,
+   "xrpl": 85905271,
+   "ethereum": 624045485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.1,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-06",
+   "total": 731229756,
+   "xrpl": 85905271,
+   "ethereum": 645324485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.748,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-07",
+   "total": 731229756,
+   "xrpl": 85905271,
+   "ethereum": 645324485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.748,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-08",
+   "total": 731229756,
+   "xrpl": 85905271,
+   "ethereum": 645324485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.748,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-09",
+   "total": 731229756,
+   "xrpl": 85905271,
+   "ethereum": 645324485,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.748,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-10",
+   "total": 728515508,
+   "xrpl": 85905271,
+   "ethereum": 642610237,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.792,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-11",
+   "total": 728515508,
+   "xrpl": 85905271,
+   "ethereum": 642610237,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.792,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-12",
+   "total": 728827508,
+   "xrpl": 85905271,
+   "ethereum": 642922237,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.787,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-13",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-14",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-15",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-16",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-17",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-18",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-19",
+   "total": 729550821,
+   "xrpl": 85905271,
+   "ethereum": 643645550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.775,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-20",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-21",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-22",
+   "total": 729950821,
+   "xrpl": 85905271,
+   "ethereum": 644045550,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.769,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-23",
+   "total": 741696777,
+   "xrpl": 85905271,
+   "ethereum": 655791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.582,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-24",
+   "total": 741696777,
+   "xrpl": 88905271,
+   "ethereum": 652791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.987,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-25",
+   "total": 741696777,
+   "xrpl": 88905271,
+   "ethereum": 652791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.987,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-26",
+   "total": 741696777,
+   "xrpl": 88905271,
+   "ethereum": 652791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.987,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-27",
+   "total": 789696777,
+   "xrpl": 88905271,
+   "ethereum": 700791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.258,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-28",
+   "total": 789696777,
+   "xrpl": 88905271,
+   "ethereum": 700791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.258,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-29",
+   "total": 789696777,
+   "xrpl": 88905271,
+   "ethereum": 700791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.258,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-09-30",
+   "total": 789696777,
+   "xrpl": 88905271,
+   "ethereum": 700791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.258,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-01",
+   "total": 789696777,
+   "xrpl": 88905271,
+   "ethereum": 700791506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.258,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-02",
+   "total": 789696777,
+   "xrpl": 90705271,
+   "ethereum": 698991506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.486,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-03",
+   "total": 789696777,
+   "xrpl": 90705271,
+   "ethereum": 698991506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.486,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-04",
+   "total": 789697139,
+   "xrpl": 91205633,
+   "ethereum": 698491506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.549,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-05",
+   "total": 789697139,
+   "xrpl": 91205633,
+   "ethereum": 698491506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.549,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-06",
+   "total": 789697139,
+   "xrpl": 91205633,
+   "ethereum": 698491506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.549,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-07",
+   "total": 789697139,
+   "xrpl": 91205633,
+   "ethereum": 698491506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.549,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-08",
+   "total": 791697139,
+   "xrpl": 91205633,
+   "ethereum": 700491506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.52,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-09",
+   "total": 789697139,
+   "xrpl": 91205633,
+   "ethereum": 698491506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.549,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-10",
+   "total": 788756939,
+   "xrpl": 91205633,
+   "ethereum": 697551306,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.563,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-11",
+   "total": 788756812,
+   "xrpl": 91205633,
+   "ethereum": 697551179,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11.563,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-12",
+   "total": 839697012,
+   "xrpl": 91205633,
+   "ethereum": 748491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.862,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-13",
+   "total": 839697012,
+   "xrpl": 91205633,
+   "ethereum": 748491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.862,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-14",
+   "total": 839697012,
+   "xrpl": 91205633,
+   "ethereum": 748491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.862,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-15",
+   "total": 840997012,
+   "xrpl": 92505633,
+   "ethereum": 748491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-16",
+   "total": 840997012,
+   "xrpl": 92505633,
+   "ethereum": 748491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-17",
+   "total": 840997012,
+   "xrpl": 92505633,
+   "ethereum": 748491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 11,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-18",
+   "total": 873997012,
+   "xrpl": 92505633,
+   "ethereum": 781491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.584,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-19",
+   "total": 873997012,
+   "xrpl": 92505633,
+   "ethereum": 781491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.584,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-20",
+   "total": 873997012,
+   "xrpl": 92505633,
+   "ethereum": 781491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.584,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-21",
+   "total": 873997012,
+   "xrpl": 92505633,
+   "ethereum": 781491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.584,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-22",
+   "total": 873997012,
+   "xrpl": 92505633,
+   "ethereum": 781491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 10.584,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-23",
+   "total": 898497012,
+   "xrpl": 117005633,
+   "ethereum": 781491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.022,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-24",
+   "total": 898497012,
+   "xrpl": 117005633,
+   "ethereum": 781491379,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.022,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-25",
+   "total": 903497057,
+   "xrpl": 117005658,
+   "ethereum": 786491399,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.95,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-26",
+   "total": 903497057,
+   "xrpl": 117005658,
+   "ethereum": 786491399,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.95,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-27",
+   "total": 903497057,
+   "xrpl": 117005658,
+   "ethereum": 786491399,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 12.95,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-28",
+   "total": 908497082,
+   "xrpl": 122005673,
+   "ethereum": 786491409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.429,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-29",
+   "total": 908497082,
+   "xrpl": 122005673,
+   "ethereum": 786491409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.429,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-30",
+   "total": 908497082,
+   "xrpl": 122005673,
+   "ethereum": 786491409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.429,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-10-31",
+   "total": 908497082,
+   "xrpl": 122005673,
+   "ethereum": 786491409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 13.429,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-01",
+   "total": 963198082,
+   "xrpl": 158005673,
+   "ethereum": 805192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.404,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-02",
+   "total": 977698082,
+   "xrpl": 158005673,
+   "ethereum": 819692409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.161,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-03",
+   "total": 977698082,
+   "xrpl": 158005673,
+   "ethereum": 819692409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 16.161,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-04",
+   "total": 1027698082,
+   "xrpl": 208005673,
+   "ethereum": 819692409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.24,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-05",
+   "total": 1025198082,
+   "xrpl": 208005673,
+   "ethereum": 817192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.289,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-06",
+   "total": 1025198082,
+   "xrpl": 208005673,
+   "ethereum": 817192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.289,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-07",
+   "total": 1025198082,
+   "xrpl": 208005673,
+   "ethereum": 817192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.289,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-08",
+   "total": 1050198082,
+   "xrpl": 208005673,
+   "ethereum": 842192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.806,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-09",
+   "total": 1050198082,
+   "xrpl": 208005673,
+   "ethereum": 842192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.806,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-10",
+   "total": 1050198082,
+   "xrpl": 208005673,
+   "ethereum": 842192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.806,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-11",
+   "total": 1050198082,
+   "xrpl": 208005673,
+   "ethereum": 842192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.806,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-12",
+   "total": 1050198082,
+   "xrpl": 208005673,
+   "ethereum": 842192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.806,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-13",
+   "total": 1050198082,
+   "xrpl": 208005673,
+   "ethereum": 842192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.806,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-14",
+   "total": 1075198082,
+   "xrpl": 208005673,
+   "ethereum": 867192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.346,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-15",
+   "total": 1089198082,
+   "xrpl": 208005673,
+   "ethereum": 881192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.097,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-16",
+   "total": 1089198082,
+   "xrpl": 208005673,
+   "ethereum": 881192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.097,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-17",
+   "total": 1089198082,
+   "xrpl": 208005673,
+   "ethereum": 881192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.097,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-18",
+   "total": 1120198082,
+   "xrpl": 208005673,
+   "ethereum": 912192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.569,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-19",
+   "total": 1120198082,
+   "xrpl": 208005673,
+   "ethereum": 912192409,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.569,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-20",
+   "total": 1126638083,
+   "xrpl": 210005673,
+   "ethereum": 916632410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.64,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-21",
+   "total": 1141638083,
+   "xrpl": 210005673,
+   "ethereum": 931632410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.395,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-22",
+   "total": 1156638083,
+   "xrpl": 210005673,
+   "ethereum": 946632410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.157,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-23",
+   "total": 1156638083,
+   "xrpl": 210005673,
+   "ethereum": 946632410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.157,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-24",
+   "total": 1156638083,
+   "xrpl": 210005673,
+   "ethereum": 946632410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.157,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-25",
+   "total": 1236148083,
+   "xrpl": 225005673,
+   "ethereum": 1011142410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.202,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-26",
+   "total": 1236148083,
+   "xrpl": 225005673,
+   "ethereum": 1011142410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.202,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-27",
+   "total": 1261148083,
+   "xrpl": 235005673,
+   "ethereum": 1026142410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.634,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-28",
+   "total": 1261148083,
+   "xrpl": 235005673,
+   "ethereum": 1026142410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.634,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-29",
+   "total": 1260898083,
+   "xrpl": 235005673,
+   "ethereum": 1025892410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.638,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-11-30",
+   "total": 1260898083,
+   "xrpl": 235005673,
+   "ethereum": 1025892410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.638,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-01",
+   "total": 1260898083,
+   "xrpl": 235005673,
+   "ethereum": 1025892410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.638,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-02",
+   "total": 1260728084,
+   "xrpl": 235005673,
+   "ethereum": 1025722411,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.64,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-03",
+   "total": 1260728084,
+   "xrpl": 235005673,
+   "ethereum": 1025722411,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.64,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-04",
+   "total": 1280728084,
+   "xrpl": 235005673,
+   "ethereum": 1045722411,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.349,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-05",
+   "total": 1280728084,
+   "xrpl": 235005673,
+   "ethereum": 1045722411,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.349,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-06",
+   "total": 1293131647,
+   "xrpl": 235005673,
+   "ethereum": 1058125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.173,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-07",
+   "total": 1293131647,
+   "xrpl": 235005673,
+   "ethereum": 1058125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.173,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-08",
+   "total": 1293131647,
+   "xrpl": 235005673,
+   "ethereum": 1058125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.173,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-09",
+   "total": 1293131647,
+   "xrpl": 235005673,
+   "ethereum": 1058125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.173,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-10",
+   "total": 1297131525,
+   "xrpl": 235005551,
+   "ethereum": 1062125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.117,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-11",
+   "total": 1297131525,
+   "xrpl": 235005551,
+   "ethereum": 1062125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.117,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-12",
+   "total": 1317131525,
+   "xrpl": 274005551,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.803,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-13",
+   "total": 1317131525,
+   "xrpl": 274005551,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.803,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-14",
+   "total": 1317131525,
+   "xrpl": 274005551,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.803,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-15",
+   "total": 1317131525,
+   "xrpl": 274005551,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.803,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-16",
+   "total": 1317131404,
+   "xrpl": 274005430,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.803,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-17",
+   "total": 1317131404,
+   "xrpl": 274005430,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.803,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-18",
+   "total": 1336131273,
+   "xrpl": 293005299,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.929,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-19",
+   "total": 1336131273,
+   "xrpl": 293005299,
+   "ethereum": 1043125974,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.929,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-20",
+   "total": 1359131173,
+   "xrpl": 293005299,
+   "ethereum": 1066125874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.558,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-21",
+   "total": 1359131173,
+   "xrpl": 293005299,
+   "ethereum": 1066125874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.558,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-22",
+   "total": 1359131173,
+   "xrpl": 293005299,
+   "ethereum": 1066125874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.558,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-23",
+   "total": 1359131173,
+   "xrpl": 293005299,
+   "ethereum": 1066125874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.558,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-24",
+   "total": 1358931173,
+   "xrpl": 293005299,
+   "ethereum": 1065925874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.561,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-25",
+   "total": 1358931173,
+   "xrpl": 293005299,
+   "ethereum": 1065925874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.561,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-26",
+   "total": 1358931173,
+   "xrpl": 293005299,
+   "ethereum": 1065925874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.561,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-27",
+   "total": 1358231173,
+   "xrpl": 293005299,
+   "ethereum": 1065225874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.573,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-28",
+   "total": 1358231173,
+   "xrpl": 293005299,
+   "ethereum": 1065225874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.573,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-29",
+   "total": 1358231173,
+   "xrpl": 293005299,
+   "ethereum": 1065225874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.573,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-30",
+   "total": 1358011173,
+   "xrpl": 293005299,
+   "ethereum": 1065005874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.576,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2025-12-31",
+   "total": 1336206103,
+   "xrpl": 293005178,
+   "ethereum": 1043200925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.928,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-01",
+   "total": 1278206224,
+   "xrpl": 235005299,
+   "ethereum": 1043200925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.386,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-02",
+   "total": 1278206224,
+   "xrpl": 235005299,
+   "ethereum": 1043200925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 18.386,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-03",
+   "total": 1345806224,
+   "xrpl": 293005299,
+   "ethereum": 1052800925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.772,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-04",
+   "total": 1345806224,
+   "xrpl": 293005299,
+   "ethereum": 1052800925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.772,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-05",
+   "total": 1345806224,
+   "xrpl": 293005299,
+   "ethereum": 1052800925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.772,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-06",
+   "total": 1345806224,
+   "xrpl": 293005299,
+   "ethereum": 1052800925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.772,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-07",
+   "total": 1345456224,
+   "xrpl": 293005299,
+   "ethereum": 1052450925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.777,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-08",
+   "total": 1345456224,
+   "xrpl": 293005299,
+   "ethereum": 1052450925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.777,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-09",
+   "total": 1385456224,
+   "xrpl": 333005299,
+   "ethereum": 1052450925,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-10",
+   "total": 1385456104,
+   "xrpl": 333005299,
+   "ethereum": 1052450805,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-11",
+   "total": 1385456104,
+   "xrpl": 333005299,
+   "ethereum": 1052450805,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-12",
+   "total": 1385456104,
+   "xrpl": 333005299,
+   "ethereum": 1052450805,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-13",
+   "total": 1385456104,
+   "xrpl": 333005299,
+   "ethereum": 1052450805,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-14",
+   "total": 1385456204,
+   "xrpl": 333005349,
+   "ethereum": 1052450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-15",
+   "total": 1385456204,
+   "xrpl": 333005349,
+   "ethereum": 1052450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-16",
+   "total": 1385456204,
+   "xrpl": 333005349,
+   "ethereum": 1052450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-17",
+   "total": 1405456101,
+   "xrpl": 333005246,
+   "ethereum": 1072450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.694,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-18",
+   "total": 1405456101,
+   "xrpl": 333005246,
+   "ethereum": 1072450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.694,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-19",
+   "total": 1405456101,
+   "xrpl": 333005246,
+   "ethereum": 1072450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.694,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-20",
+   "total": 1405456101,
+   "xrpl": 333005246,
+   "ethereum": 1072450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.694,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-21",
+   "total": 1405456101,
+   "xrpl": 333005246,
+   "ethereum": 1072450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.694,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-22",
+   "total": 1400456101,
+   "xrpl": 328005246,
+   "ethereum": 1072450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.421,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-23",
+   "total": 1410456101,
+   "xrpl": 338005246,
+   "ethereum": 1072450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.964,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-24",
+   "total": 1415456101,
+   "xrpl": 338005246,
+   "ethereum": 1077450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.88,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-25",
+   "total": 1415456101,
+   "xrpl": 338005246,
+   "ethereum": 1077450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.88,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-26",
+   "total": 1415456101,
+   "xrpl": 338005246,
+   "ethereum": 1077450855,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.88,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-27",
+   "total": 1415456111,
+   "xrpl": 338005246,
+   "ethereum": 1077450865,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.88,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-28",
+   "total": 1415455995,
+   "xrpl": 338005246,
+   "ethereum": 1077450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.88,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-29",
+   "total": 1415455995,
+   "xrpl": 338005246,
+   "ethereum": 1077450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.88,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-30",
+   "total": 1450455995,
+   "xrpl": 338005246,
+   "ethereum": 1112450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.303,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-01-31",
+   "total": 1357255995,
+   "xrpl": 260805246,
+   "ethereum": 1096450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.216,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-01",
+   "total": 1357255995,
+   "xrpl": 260805246,
+   "ethereum": 1096450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.216,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-02",
+   "total": 1357255995,
+   "xrpl": 260805246,
+   "ethereum": 1096450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.216,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-03",
+   "total": 1459455995,
+   "xrpl": 348005246,
+   "ethereum": 1111450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.845,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-04",
+   "total": 1494455995,
+   "xrpl": 348005246,
+   "ethereum": 1146450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.286,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-05",
+   "total": 1494455885,
+   "xrpl": 348005136,
+   "ethereum": 1146450749,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.286,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-06",
+   "total": 1494441190,
+   "xrpl": 348005136,
+   "ethereum": 1146436054,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.287,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-07",
+   "total": 1494441190,
+   "xrpl": 348005136,
+   "ethereum": 1146436054,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.287,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-08",
+   "total": 1491941190,
+   "xrpl": 348005136,
+   "ethereum": 1143936054,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.326,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-09",
+   "total": 1491941190,
+   "xrpl": 348005136,
+   "ethereum": 1143936054,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.326,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-10",
+   "total": 1521941230,
+   "xrpl": 348005151,
+   "ethereum": 1173936079,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-11",
+   "total": 1521941230,
+   "xrpl": 348005151,
+   "ethereum": 1173936079,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-12",
+   "total": 1521941230,
+   "xrpl": 348005151,
+   "ethereum": 1173936079,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-13",
+   "total": 1521941118,
+   "xrpl": 348005151,
+   "ethereum": 1173935967,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-14",
+   "total": 1521941118,
+   "xrpl": 348005151,
+   "ethereum": 1173935967,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-15",
+   "total": 1521941118,
+   "xrpl": 348005151,
+   "ethereum": 1173935967,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-16",
+   "total": 1521941118,
+   "xrpl": 348005151,
+   "ethereum": 1173935967,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-17",
+   "total": 1521941118,
+   "xrpl": 348005151,
+   "ethereum": 1173935967,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-18",
+   "total": 1521941118,
+   "xrpl": 348005151,
+   "ethereum": 1173935967,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.866,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-19",
+   "total": 1521740776,
+   "xrpl": 348005050,
+   "ethereum": 1173735726,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.869,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-20",
+   "total": 1538640717,
+   "xrpl": 348005098,
+   "ethereum": 1190635619,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.618,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-21",
+   "total": 1558570717,
+   "xrpl": 348005098,
+   "ethereum": 1210565619,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.328,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-22",
+   "total": 1558570717,
+   "xrpl": 348005098,
+   "ethereum": 1210565619,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.328,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-23",
+   "total": 1558570717,
+   "xrpl": 348005098,
+   "ethereum": 1210565619,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.328,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-24",
+   "total": 1558420717,
+   "xrpl": 347855098,
+   "ethereum": 1210565619,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.321,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-25",
+   "total": 1558420615,
+   "xrpl": 347855098,
+   "ethereum": 1210565517,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.321,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-26",
+   "total": 1563678851,
+   "xrpl": 345005098,
+   "ethereum": 1218673753,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.064,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-27",
+   "total": 1563678851,
+   "xrpl": 345005098,
+   "ethereum": 1218673753,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.064,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-02-28",
+   "total": 1495023851,
+   "xrpl": 256350098,
+   "ethereum": 1238673753,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 17.147,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-01",
+   "total": 1495023851,
+   "xrpl": 256350098,
+   "ethereum": 1238673753,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 17.147,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-02",
+   "total": 1495023851,
+   "xrpl": 256350098,
+   "ethereum": 1238673753,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 17.147,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-03",
+   "total": 1583678814,
+   "xrpl": 345005078,
+   "ethereum": 1238673736,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.785,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-04",
+   "total": 1583678814,
+   "xrpl": 345005078,
+   "ethereum": 1238673736,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.785,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-05",
+   "total": 1583678814,
+   "xrpl": 345005078,
+   "ethereum": 1238673736,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.785,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-06",
+   "total": 1588678814,
+   "xrpl": 355005078,
+   "ethereum": 1233673736,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.346,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-07",
+   "total": 1588678714,
+   "xrpl": 355005078,
+   "ethereum": 1233673636,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.346,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-08",
+   "total": 1588678714,
+   "xrpl": 355005078,
+   "ethereum": 1233673636,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.346,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-09",
+   "total": 1579578714,
+   "xrpl": 355005078,
+   "ethereum": 1224573636,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.475,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-10",
+   "total": 1586579679,
+   "xrpl": 355005078,
+   "ethereum": 1231574601,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.375,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-11",
+   "total": 1575577714,
+   "xrpl": 345003078,
+   "ethereum": 1230574636,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.897,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-12",
+   "total": 1578567714,
+   "xrpl": 315003078,
+   "ethereum": 1263564636,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.955,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-13",
+   "total": 1562628408,
+   "xrpl": 315003078,
+   "ethereum": 1247625330,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.159,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-14",
+   "total": 1552628407,
+   "xrpl": 315003078,
+   "ethereum": 1237625329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.288,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-15",
+   "total": 1552628407,
+   "xrpl": 315003078,
+   "ethereum": 1237625329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.288,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-16",
+   "total": 1552628407,
+   "xrpl": 315003078,
+   "ethereum": 1237625329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.288,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-17",
+   "total": 1549571407,
+   "xrpl": 315446078,
+   "ethereum": 1234125329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.357,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-18",
+   "total": 1525616304,
+   "xrpl": 305445975,
+   "ethereum": 1220170329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.021,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-19",
+   "total": 1525616304,
+   "xrpl": 305445975,
+   "ethereum": 1220170329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.021,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-20",
+   "total": 1535616168,
+   "xrpl": 305445839,
+   "ethereum": 1230170329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 19.891,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-21",
+   "total": 1527016168,
+   "xrpl": 305845839,
+   "ethereum": 1221170329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.029,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-22",
+   "total": 1527016168,
+   "xrpl": 305845839,
+   "ethereum": 1221170329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.029,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-23",
+   "total": 1527016168,
+   "xrpl": 305845839,
+   "ethereum": 1221170329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.029,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-24",
+   "total": 1481758168,
+   "xrpl": 305845839,
+   "ethereum": 1175912329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 20.641,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-25",
+   "total": 1432158163,
+   "xrpl": 305845834,
+   "ethereum": 1126312329,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.356,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-26",
+   "total": 1437074727,
+   "xrpl": 305762206,
+   "ethereum": 1131312521,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.277,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-27",
+   "total": 1411355494,
+   "xrpl": 308862206,
+   "ethereum": 1102493288,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 21.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-28",
+   "total": 1410355492,
+   "xrpl": 317862206,
+   "ethereum": 1092493286,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.538,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-29",
+   "total": 1410355492,
+   "xrpl": 317862206,
+   "ethereum": 1092493286,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.538,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-30",
+   "total": 1410355492,
+   "xrpl": 317862206,
+   "ethereum": 1092493286,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.538,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-03-31",
+   "total": 1416355948,
+   "xrpl": 317862206,
+   "ethereum": 1098493742,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 22.442,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-01",
+   "total": 1247271089,
+   "xrpl": 189777344,
+   "ethereum": 1057493745,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 15.215,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-02",
+   "total": 1308475248,
+   "xrpl": 340277344,
+   "ethereum": 968197904,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 26.006,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-03",
+   "total": 1370825422,
+   "xrpl": 340277233,
+   "ethereum": 1030548189,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.823,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-04",
+   "total": 1370825222,
+   "xrpl": 340277233,
+   "ethereum": 1030547989,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.823,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-05",
+   "total": 1370825222,
+   "xrpl": 340277233,
+   "ethereum": 1030547989,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.823,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-06",
+   "total": 1370825222,
+   "xrpl": 340277233,
+   "ethereum": 1030547989,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.823,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-07",
+   "total": 1359862889,
+   "xrpl": 340277238,
+   "ethereum": 1019585651,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.023,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-08",
+   "total": 1344862870,
+   "xrpl": 334277238,
+   "ethereum": 1010585632,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.856,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-09",
+   "total": 1374271615,
+   "xrpl": 334277134,
+   "ethereum": 1039994481,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.324,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-10",
+   "total": 1378771390,
+   "xrpl": 336777023,
+   "ethereum": 1041994367,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.426,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-11",
+   "total": 1391771362,
+   "xrpl": 334777023,
+   "ethereum": 1056994339,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.054,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-12",
+   "total": 1391771362,
+   "xrpl": 334777023,
+   "ethereum": 1056994339,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.054,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-13",
+   "total": 1420661362,
+   "xrpl": 334777023,
+   "ethereum": 1085884339,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.565,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-14",
+   "total": 1441761011,
+   "xrpl": 334776823,
+   "ethereum": 1106984188,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.22,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-15",
+   "total": 1463761355,
+   "xrpl": 339776823,
+   "ethereum": 1123984532,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.213,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-16",
+   "total": 1469961329,
+   "xrpl": 345776823,
+   "ethereum": 1124184506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.523,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-17",
+   "total": 1467701529,
+   "xrpl": 353776823,
+   "ethereum": 1113924706,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.104,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-18",
+   "total": 1416956483,
+   "xrpl": 353776823,
+   "ethereum": 1063179660,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.967,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-19",
+   "total": 1416956483,
+   "xrpl": 353776823,
+   "ethereum": 1063179660,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.967,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-20",
+   "total": 1416956483,
+   "xrpl": 353776823,
+   "ethereum": 1063179660,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.967,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-21",
+   "total": 1426996980,
+   "xrpl": 359776823,
+   "ethereum": 1067220157,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.212,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-22",
+   "total": 1437896975,
+   "xrpl": 366776823,
+   "ethereum": 1071120152,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.508,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-23",
+   "total": 1461896835,
+   "xrpl": 366776823,
+   "ethereum": 1095120012,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.089,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-24",
+   "total": 1493711840,
+   "xrpl": 381776828,
+   "ethereum": 1111935012,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.559,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-25",
+   "total": 1565386640,
+   "xrpl": 381776731,
+   "ethereum": 1183609909,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.389,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-26",
+   "total": 1590386434,
+   "xrpl": 381776525,
+   "ethereum": 1208609909,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.005,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-27",
+   "total": 1590386434,
+   "xrpl": 381776525,
+   "ethereum": 1208609909,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.005,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-28",
+   "total": 1586636444,
+   "xrpl": 396776547,
+   "ethereum": 1189859897,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.007,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-29",
+   "total": 1570846442,
+   "xrpl": 400986557,
+   "ethereum": 1169859885,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.527,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-04-30",
+   "total": 1557432352,
+   "xrpl": 372572560,
+   "ethereum": 1184859792,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.922,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-01",
+   "total": 1444434832,
+   "xrpl": 253274560,
+   "ethereum": 1191160272,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 17.535,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-02",
+   "total": 1559982732,
+   "xrpl": 376322460,
+   "ethereum": 1183660272,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.124,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-03",
+   "total": 1559982732,
+   "xrpl": 376322460,
+   "ethereum": 1183660272,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.124,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-04",
+   "total": 1555078403,
+   "xrpl": 371418131,
+   "ethereum": 1183660272,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 23.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-05",
+   "total": 1537873243,
+   "xrpl": 369518009,
+   "ethereum": 1168355234,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.028,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-06",
+   "total": 1526340094,
+   "xrpl": 369518009,
+   "ethereum": 1156822085,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.209,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-07",
+   "total": 1534259436,
+   "xrpl": 372817770,
+   "ethereum": 1161441666,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.3,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-08",
+   "total": 1535640838,
+   "xrpl": 372817770,
+   "ethereum": 1162823068,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.278,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-09",
+   "total": 1535832461,
+   "xrpl": 385766770,
+   "ethereum": 1150065691,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.118,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-10",
+   "total": 1531832461,
+   "xrpl": 381816770,
+   "ethereum": 1150015691,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.925,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-11",
+   "total": 1526332461,
+   "xrpl": 378816770,
+   "ethereum": 1147515691,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.819,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-12",
+   "total": 1533388079,
+   "xrpl": 382318666,
+   "ethereum": 1151069413,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 24.933,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-13",
+   "total": 1553782771,
+   "xrpl": 401257361,
+   "ethereum": 1152525410,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.825,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-14",
+   "total": 1553521632,
+   "xrpl": 400996772,
+   "ethereum": 1152524860,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.812,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-15",
+   "total": 1562589503,
+   "xrpl": 397066803,
+   "ethereum": 1165522700,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.411,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-16",
+   "total": 1541783955,
+   "xrpl": 404337633,
+   "ethereum": 1137446322,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 26.225,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-17",
+   "total": 1545683955,
+   "xrpl": 402837633,
+   "ethereum": 1142846322,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 26.062,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-18",
+   "total": 1551683955,
+   "xrpl": 402837633,
+   "ethereum": 1148846322,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 25.961,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-19",
+   "total": 1600129571,
+   "xrpl": 436194033,
+   "ethereum": 1163935538,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 27.26,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-20",
+   "total": 1748290634,
+   "xrpl": 663767791,
+   "ethereum": 1084522843,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 37.967,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-21",
+   "total": 1748290634,
+   "xrpl": 663767791,
+   "ethereum": 1084522843,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 37.967,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-22",
+   "total": 1753190114,
+   "xrpl": 686631166,
+   "ethereum": 1066558948,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.165,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-23",
+   "total": 1762463228,
+   "xrpl": 683773370,
+   "ethereum": 1078689858,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.796,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-24",
+   "total": 1759463229,
+   "xrpl": 678773371,
+   "ethereum": 1080689858,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.578,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-25",
+   "total": 1744463224,
+   "xrpl": 678573371,
+   "ethereum": 1065889853,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.899,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-26",
+   "total": 1741433224,
+   "xrpl": 678563371,
+   "ethereum": 1062869853,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.966,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-27",
+   "total": 1779431868,
+   "xrpl": 696663411,
+   "ethereum": 1082768457,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.151,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-28",
+   "total": 1744781845,
+   "xrpl": 699388846,
+   "ethereum": 1045392999,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 40.085,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-29",
+   "total": 1728194001,
+   "xrpl": 705324813,
+   "ethereum": 1022869188,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 40.813,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-30",
+   "total": 1694326525,
+   "xrpl": 613271598,
+   "ethereum": 1081054927,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 36.196,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-05-31",
+   "total": 1698326525,
+   "xrpl": 613271598,
+   "ethereum": 1085054927,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 36.11,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-01",
+   "total": 1698326525,
+   "xrpl": 613271598,
+   "ethereum": 1085054927,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 36.11,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-02",
+   "total": 1813709638,
+   "xrpl": 734429656,
+   "ethereum": 1079279982,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 40.493,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-03",
+   "total": 1806903171,
+   "xrpl": 730710656,
+   "ethereum": 1076192515,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 40.44,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-04",
+   "total": 1748638599,
+   "xrpl": 735461726,
+   "ethereum": 1013176873,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.059,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-05",
+   "total": 1697399098,
+   "xrpl": 748195377,
+   "ethereum": 949203721,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.079,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-06",
+   "total": 1685999098,
+   "xrpl": 754795377,
+   "ethereum": 931203721,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.768,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-07",
+   "total": 1685999098,
+   "xrpl": 754795377,
+   "ethereum": 931203721,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.768,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-08",
+   "total": 1685999098,
+   "xrpl": 754795377,
+   "ethereum": 931203721,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.768,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-09",
+   "total": 1672287356,
+   "xrpl": 756796377,
+   "ethereum": 915490979,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 45.255,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-10",
+   "total": 1651324394,
+   "xrpl": 757296377,
+   "ethereum": 894028017,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 45.86,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-11",
+   "total": 1650724393,
+   "xrpl": 761696377,
+   "ethereum": 889028016,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.143,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-12",
+   "total": 1650204403,
+   "xrpl": 761176387,
+   "ethereum": 889028016,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.126,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-13",
+   "total": 1638894199,
+   "xrpl": 759866293,
+   "ethereum": 879027906,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.365,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-14",
+   "total": 1638894199,
+   "xrpl": 759866293,
+   "ethereum": 879027906,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.365,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-15",
+   "total": 1638894199,
+   "xrpl": 759866293,
+   "ethereum": 879027906,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.365,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-16",
+   "total": 1646676206,
+   "xrpl": 763443303,
+   "ethereum": 883232903,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.363,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-17",
+   "total": 1637396610,
+   "xrpl": 763858303,
+   "ethereum": 873538307,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.651,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-18",
+   "total": 1647824947,
+   "xrpl": 772558303,
+   "ethereum": 875266644,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.884,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-19",
+   "total": 1630864029,
+   "xrpl": 776096885,
+   "ethereum": 854767144,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.588,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-20",
+   "total": 1628364029,
+   "xrpl": 776096885,
+   "ethereum": 852267144,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.661,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-21",
+   "total": 1628364029,
+   "xrpl": 776096885,
+   "ethereum": 852267144,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.661,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-22",
+   "total": 1628364029,
+   "xrpl": 776096885,
+   "ethereum": 852267144,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.661,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-23",
+   "total": 1619124632,
+   "xrpl": 781296885,
+   "ethereum": 837827747,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 48.254,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-24",
+   "total": 1597101649,
+   "xrpl": 784896468,
+   "ethereum": 812205181,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.145,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-25",
+   "total": 1585649704,
+   "xrpl": 792526385,
+   "ethereum": 793123319,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.981,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-26",
+   "total": 1575854085,
+   "xrpl": 804255555,
+   "ethereum": 771598530,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.036,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-27",
+   "total": 1570683312,
+   "xrpl": 810384782,
+   "ethereum": 760298530,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.594,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-28",
+   "total": 1570683312,
+   "xrpl": 810384782,
+   "ethereum": 760298530,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.594,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-29",
+   "total": 1566383312,
+   "xrpl": 810384782,
+   "ethereum": 755998530,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.736,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-06-30",
+   "total": 1564145508,
+   "xrpl": 813074782,
+   "ethereum": 751070726,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.982,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-01",
+   "total": 1411033453,
+   "xrpl": 676949657,
+   "ethereum": 734083796,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.975,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-02",
+   "total": 1580665302,
+   "xrpl": 846410278,
+   "ethereum": 734255024,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.548,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-03",
+   "total": 1634364732,
+   "xrpl": 844533878,
+   "ethereum": 789830854,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.674,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-04",
+   "total": 1585475267,
+   "xrpl": 848138878,
+   "ethereum": 737336389,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.494,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-05",
+   "total": 1575475267,
+   "xrpl": 848138878,
+   "ethereum": 727336389,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.834,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-06",
+   "total": 1575475267,
+   "xrpl": 848138878,
+   "ethereum": 727336389,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.834,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-07",
+   "total": 1596083816,
+   "xrpl": 851337868,
+   "ethereum": 744745948,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.339,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-08",
+   "total": 1582069472,
+   "xrpl": 853922767,
+   "ethereum": 728146705,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.975,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-09",
+   "total": 1565980215,
+   "xrpl": 855131231,
+   "ethereum": 710848984,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 54.607,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-10",
+   "total": 1550308482,
+   "xrpl": 859127855,
+   "ethereum": 691180627,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 55.417,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-11",
+   "total": 1539279910,
+   "xrpl": 863202801,
+   "ethereum": 676077109,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.078,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-12",
+   "total": 1539279910,
+   "xrpl": 863352801,
+   "ethereum": 675927109,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.088,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-13",
+   "total": 1539279910,
+   "xrpl": 863352801,
+   "ethereum": 675927109,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.088,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-14",
+   "total": 1531099357,
+   "xrpl": 871171734,
+   "ethereum": 659927623,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.898,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-15",
+   "total": 1518273002,
+   "xrpl": 867795734,
+   "ethereum": 650477268,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 57.157,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-16",
+   "total": 1515675877,
+   "xrpl": 858820732,
+   "ethereum": 656855145,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.663,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-17",
+   "total": 1514175624,
+   "xrpl": 867823223,
+   "ethereum": 646352401,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 57.313,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-18",
+   "total": 1531285286,
+   "xrpl": 882723234,
+   "ethereum": 648562052,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 57.646,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-19",
+   "total": 1531285286,
+   "xrpl": 882723234,
+   "ethereum": 648562052,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 57.646,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-20",
+   "total": 1531285284,
+   "xrpl": 882723234,
+   "ethereum": 648562050,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 57.646,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-21",
+   "total": 1642886965,
+   "xrpl": 888825236,
+   "ethereum": 754061729,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 54.101,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-22",
+   "total": 1583234095,
+   "xrpl": 888425236,
+   "ethereum": 694808859,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.115,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-23",
+   "total": 1575057145,
+   "xrpl": 876931236,
+   "ethereum": 698125909,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 55.676,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-24",
+   "total": 1593950583,
+   "xrpl": 896489275,
+   "ethereum": 697461308,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.243,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-25",
+   "total": 1589347333,
+   "xrpl": 894585806,
+   "ethereum": 694761527,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.286,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-26",
+   "total": 1589347333,
+   "xrpl": 894585806,
+   "ethereum": 694761527,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.286,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-27",
+   "total": 1589347333,
+   "xrpl": 894585806,
+   "ethereum": 694761527,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.286,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-28",
+   "total": 1585640241,
+   "xrpl": 890678574,
+   "ethereum": 694961667,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.172,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-29",
+   "total": 1595420285,
+   "xrpl": 907463937,
+   "ethereum": 687956348,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 56.879,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-30",
+   "total": 1569203753,
+   "xrpl": 872497214,
+   "ethereum": 696706539,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 55.601,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-07-31",
+   "total": 1583205896,
+   "xrpl": 881203438,
+   "ethereum": 702002458,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 55.659,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-01",
+   "total": 1463694085,
+   "xrpl": 759671211,
+   "ethereum": 704022874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.901,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-02",
+   "total": 1468744590,
+   "xrpl": 764721716,
+   "ethereum": 704022874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 52.066,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-03",
+   "total": 1463694085,
+   "xrpl": 759671211,
+   "ethereum": 704022874,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.901,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-04",
+   "total": 1551010868,
+   "xrpl": 850688754,
+   "ethereum": 700322114,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 54.847,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-05",
+   "total": 1550402558,
+   "xrpl": 853057662,
+   "ethereum": 697344896,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 55.022,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-06",
+   "total": 1593830866,
+   "xrpl": 848445970,
+   "ethereum": 745384896,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.233,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-07",
+   "total": 1589608043,
+   "xrpl": 845703146,
+   "ethereum": 743904897,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.202,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-08",
+   "total": 1584167815,
+   "xrpl": 853457126,
+   "ethereum": 730710689,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.874,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-09",
+   "total": 1584167815,
+   "xrpl": 853457126,
+   "ethereum": 730710689,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.874,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-10",
+   "total": 1584167815,
+   "xrpl": 853457126,
+   "ethereum": 730710689,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 53.874,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-11",
+   "total": 1553992825,
+   "xrpl": 817607126,
+   "ethereum": 736385699,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 52.613,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-12",
+   "total": 1573599486,
+   "xrpl": 816392602,
+   "ethereum": 757206884,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.881,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-13",
+   "total": 1575442827,
+   "xrpl": 814281465,
+   "ethereum": 761161362,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.686,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-14",
+   "total": 1576784136,
+   "xrpl": 815020025,
+   "ethereum": 761764111,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 51.689,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-15",
+   "total": 1716243529,
+   "xrpl": 849499398,
+   "ethereum": 866744131,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.498,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-16",
+   "total": 1716243529,
+   "xrpl": 849499398,
+   "ethereum": 866744131,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.498,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-17",
+   "total": 1716243529,
+   "xrpl": 849499398,
+   "ethereum": 866744131,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.498,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-18",
+   "total": 1763194781,
+   "xrpl": 898677028,
+   "ethereum": 864517753,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 50.969,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-19",
+   "total": 1760344344,
+   "xrpl": 880691302,
+   "ethereum": 879653042,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 50.029,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-20",
+   "total": 1815452421,
+   "xrpl": 914697106,
+   "ethereum": 900755315,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 50.384,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-21",
+   "total": 1888452593,
+   "xrpl": 935360918,
+   "ethereum": 953091675,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.531,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-22",
+   "total": 2073364567,
+   "xrpl": 988360918,
+   "ethereum": 1085003649,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.669,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-23",
+   "total": 2073364566,
+   "xrpl": 988360918,
+   "ethereum": 1085003648,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.669,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-24",
+   "total": 2077364566,
+   "xrpl": 988408503,
+   "ethereum": 1088956063,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.58,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-25",
+   "total": 2072115601,
+   "xrpl": 962776883,
+   "ethereum": 1109338718,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.463,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-26",
+   "total": 2078678602,
+   "xrpl": 956677096,
+   "ethereum": 1122001506,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.023,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-27",
+   "total": 2107798722,
+   "xrpl": 975452345,
+   "ethereum": 1132346377,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.278,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-28",
+   "total": 2195084556,
+   "xrpl": 994802307,
+   "ethereum": 1200282249,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 45.32,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-29",
+   "total": 2319539527,
+   "xrpl": 1036086334,
+   "ethereum": 1283453193,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.668,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-30",
+   "total": 2350239527,
+   "xrpl": 1040586334,
+   "ethereum": 1309653193,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.276,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-08-31",
+   "total": 2369089791,
+   "xrpl": 1040586334,
+   "ethereum": 1328503457,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.923,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-01",
+   "total": 2263316132,
+   "xrpl": 913463999,
+   "ethereum": 1349852133,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 40.36,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-02",
+   "total": 2394989660,
+   "xrpl": 1049361578,
+   "ethereum": 1345628082,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.815,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-03",
+   "total": 2378513750,
+   "xrpl": 1029838693,
+   "ethereum": 1348675057,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.298,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-04",
+   "total": 2395453428,
+   "xrpl": 1032862128,
+   "ethereum": 1362591300,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.118,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-05",
+   "total": 2407050571,
+   "xrpl": 1030304054,
+   "ethereum": 1376746517,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.804,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-06",
+   "total": 2407050571,
+   "xrpl": 1030304054,
+   "ethereum": 1376746517,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.804,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-07",
+   "total": 2407050573,
+   "xrpl": 1028940439,
+   "ethereum": 1378110134,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.747,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-08",
+   "total": 2431550573,
+   "xrpl": 1028940439,
+   "ethereum": 1402610134,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.316,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-09",
+   "total": 2441344797,
+   "xrpl": 1038734663,
+   "ethereum": 1402610134,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.548,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-10",
+   "total": 2421206318,
+   "xrpl": 1033001745,
+   "ethereum": 1388204573,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.665,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-11",
+   "total": 2404706313,
+   "xrpl": 1031501745,
+   "ethereum": 1373204568,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.895,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-12",
+   "total": 2422747373,
+   "xrpl": 1053014745,
+   "ethereum": 1369732628,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.464,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-13",
+   "total": 2422747373,
+   "xrpl": 1053014745,
+   "ethereum": 1369732628,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.464,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-14",
+   "total": 2422747371,
+   "xrpl": 1053014745,
+   "ethereum": 1369732626,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.464,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-15",
+   "total": 2382305535,
+   "xrpl": 1012959641,
+   "ethereum": 1369345894,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.52,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-16",
+   "total": 2344438472,
+   "xrpl": 999572574,
+   "ethereum": 1344865898,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.636,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-17",
+   "total": 2344652467,
+   "xrpl": 1001758574,
+   "ethereum": 1342893893,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.725,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-18",
+   "total": 2353183532,
+   "xrpl": 1000548896,
+   "ethereum": 1352634636,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.519,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-19",
+   "total": 2378895733,
+   "xrpl": 1036370860,
+   "ethereum": 1342524873,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.565,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-20",
+   "total": 2378893894,
+   "xrpl": 1036369021,
+   "ethereum": 1342524873,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.565,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-21",
+   "total": 2378893894,
+   "xrpl": 1036369021,
+   "ethereum": 1342524873,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.565,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-22",
+   "total": 2444713026,
+   "xrpl": 1100719021,
+   "ethereum": 1343994005,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 45.024,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-23",
+   "total": 2426483055,
+   "xrpl": 1072622889,
+   "ethereum": 1353860166,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.205,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-24",
+   "total": 2366865907,
+   "xrpl": 1059895129,
+   "ethereum": 1306970778,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.781,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-25",
+   "total": 2408868243,
+   "xrpl": 1067397467,
+   "ethereum": 1341470776,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.311,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-26",
+   "total": 2491172086,
+   "xrpl": 1100811209,
+   "ethereum": 1390360877,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.188,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-27",
+   "total": 2491172036,
+   "xrpl": 1100811209,
+   "ethereum": 1390360827,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.188,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-28",
+   "total": 2491172011,
+   "xrpl": 1099407354,
+   "ethereum": 1391764657,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.132,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-29",
+   "total": 2517591692,
+   "xrpl": 1121371354,
+   "ethereum": 1396220338,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.541,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-09-30",
+   "total": 2521028997,
+   "xrpl": 1124741354,
+   "ethereum": 1396287643,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 44.614,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-01",
+   "total": 2399894611,
+   "xrpl": 1013522847,
+   "ethereum": 1386371764,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.232,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-02",
+   "total": 2509673165,
+   "xrpl": 1235702741,
+   "ethereum": 1273970424,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.238,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-03",
+   "total": 2503570115,
+   "xrpl": 1227175754,
+   "ethereum": 1276394361,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.017,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-04",
+   "total": 2503570115,
+   "xrpl": 1227175754,
+   "ethereum": 1276394361,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.017,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-05",
+   "total": 2503570115,
+   "xrpl": 1227175754,
+   "ethereum": 1276394361,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.017,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-06",
+   "total": 2495569998,
+   "xrpl": 1220793754,
+   "ethereum": 1274776244,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 48.918,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-07",
+   "total": 2527444741,
+   "xrpl": 1246675212,
+   "ethereum": 1280769529,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 49.326,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-08",
+   "total": 2529289858,
+   "xrpl": 1227663262,
+   "ethereum": 1301626596,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 48.538,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-09",
+   "total": 2475643343,
+   "xrpl": 1168995245,
+   "ethereum": 1306648098,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 47.22,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-10",
+   "total": 2446900104,
+   "xrpl": 1142773790,
+   "ethereum": 1304126314,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.703,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-11",
+   "total": 2446900104,
+   "xrpl": 1142773790,
+   "ethereum": 1304126314,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.703,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-12",
+   "total": 2446900104,
+   "xrpl": 1142773790,
+   "ethereum": 1304126314,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 46.703,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-13",
+   "total": 2426541288,
+   "xrpl": 1113773790,
+   "ethereum": 1312767498,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 45.9,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-14",
+   "total": 2398644245,
+   "xrpl": 1032776747,
+   "ethereum": 1365867498,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.057,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-15",
+   "total": 2414967488,
+   "xrpl": 1059760301,
+   "ethereum": 1355207187,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.883,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-16",
+   "total": 2405748299,
+   "xrpl": 1046787452,
+   "ethereum": 1358960847,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 43.512,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-17",
+   "total": 2432838165,
+   "xrpl": 1029443743,
+   "ethereum": 1403394422,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.315,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-18",
+   "total": 2432838165,
+   "xrpl": 1029443743,
+   "ethereum": 1403394422,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.315,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-19",
+   "total": 2423737844,
+   "xrpl": 1020343422,
+   "ethereum": 1403394422,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 42.098,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-20",
+   "total": 2402347096,
+   "xrpl": 941353317,
+   "ethereum": 1460993779,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.185,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-21",
+   "total": 2404711041,
+   "xrpl": 953857581,
+   "ethereum": 1450853460,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.666,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-22",
+   "total": 2355932006,
+   "xrpl": 907257607,
+   "ethereum": 1448674399,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.509,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-23",
+   "total": 2397721635,
+   "xrpl": 939815671,
+   "ethereum": 1457905964,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.196,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-24",
+   "total": 2469681723,
+   "xrpl": 967573549,
+   "ethereum": 1502108174,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.178,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-25",
+   "total": 2466681723,
+   "xrpl": 967573549,
+   "ethereum": 1499108174,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.226,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-26",
+   "total": 2466818723,
+   "xrpl": 967573549,
+   "ethereum": 1499245174,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 39.224,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-27",
+   "total": 2566999387,
+   "xrpl": 994673549,
+   "ethereum": 1572325838,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.748,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-28",
+   "total": 2598709665,
+   "xrpl": 1001880102,
+   "ethereum": 1596829563,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.553,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-29",
+   "total": 2603693086,
+   "xrpl": 977635476,
+   "ethereum": 1626057610,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 37.548,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-30",
+   "total": 2608879531,
+   "xrpl": 991722210,
+   "ethereum": 1617157321,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 38.013,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-10-31",
+   "total": 2417196443,
+   "xrpl": 707358110,
+   "ethereum": 1709838333,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 29.264,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-01",
+   "total": 2417196443,
+   "xrpl": 707358110,
+   "ethereum": 1709838333,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 29.264,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-02",
+   "total": 2417196442,
+   "xrpl": 711828559,
+   "ethereum": 1705367883,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 29.449,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-03",
+   "total": 2546542868,
+   "xrpl": 852429771,
+   "ethereum": 1694113097,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 33.474,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-04",
+   "total": 2565383124,
+   "xrpl": 849695941,
+   "ethereum": 1715687183,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 33.122,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-05",
+   "total": 2597606374,
+   "xrpl": 871138461,
+   "ethereum": 1726467913,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 33.536,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-06",
+   "total": 2631340842,
+   "xrpl": 897012121,
+   "ethereum": 1734328721,
+   "other": 0,
+   "other_chains": {},
+   "xrpl_share_pct": 34.09,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-07",
+   "total": 2687340775,
+   "xrpl": 884538230,
+   "ethereum": 1786701551,
+   "other": 16100994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16100576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 32.915,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-08",
+   "total": 2687340775,
+   "xrpl": 884321217,
+   "ethereum": 1786918564,
+   "other": 16100994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16100576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 32.907,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-09",
+   "total": 2691340746,
+   "xrpl": 878321188,
+   "ethereum": 1796918564,
+   "other": 16100994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16100576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 32.635,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-10",
+   "total": 2677282401,
+   "xrpl": 863664743,
+   "ethereum": 1797515664,
+   "other": 16101994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16101576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 32.259,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-11",
+   "total": 2716288813,
+   "xrpl": 892770369,
+   "ethereum": 1807413950,
+   "other": 16104494,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16104076,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 32.867,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-12",
+   "total": 2701443813,
+   "xrpl": 873740991,
+   "ethereum": 1811598328,
+   "other": 16104494,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16104076,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 32.343,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-13",
+   "total": 2689879037,
+   "xrpl": 818566328,
+   "ethereum": 1855205715,
+   "other": 16106994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16106576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 30.431,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-14",
+   "total": 2780731056,
+   "xrpl": 764089628,
+   "ethereum": 2000534434,
+   "other": 16106994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16106576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 27.478,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-15",
+   "total": 2798831064,
+   "xrpl": 762824103,
+   "ethereum": 2019899967,
+   "other": 16106994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16106576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 27.255,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-16",
+   "total": 2798831064,
+   "xrpl": 762599975,
+   "ethereum": 2020124095,
+   "other": 16106994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16106576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 27.247,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-17",
+   "total": 2777428439,
+   "xrpl": 716695009,
+   "ethereum": 2044626436,
+   "other": 16106994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16106576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.804,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-18",
+   "total": 2788146275,
+   "xrpl": 721198829,
+   "ethereum": 2050840452,
+   "other": 16106994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16106576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.867,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-19",
+   "total": 2804588286,
+   "xrpl": 714385967,
+   "ethereum": 2073990325,
+   "other": 16211994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16211576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.472,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-20",
+   "total": 2825241530,
+   "xrpl": 746339211,
+   "ethereum": 2062690325,
+   "other": 16211994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16211576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.417,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-21",
+   "total": 2873785181,
+   "xrpl": 768557088,
+   "ethereum": 2089016099,
+   "other": 16211994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16211576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.744,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-22",
+   "total": 2873785181,
+   "xrpl": 768557088,
+   "ethereum": 2089016099,
+   "other": 16211994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16211576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.744,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-23",
+   "total": 2873785182,
+   "xrpl": 768222454,
+   "ethereum": 2089350734,
+   "other": 16211994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16211576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.732,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-24",
+   "total": 2816173314,
+   "xrpl": 756222948,
+   "ethereum": 2043738372,
+   "other": 16211994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16211576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.853,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-25",
+   "total": 2805664115,
+   "xrpl": 760664546,
+   "ethereum": 2028787575,
+   "other": 16211994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16211576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 27.112,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-26",
+   "total": 2799177521,
+   "xrpl": 748502491,
+   "ethereum": 2034263036,
+   "other": 16411994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16411576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.74,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-27",
+   "total": 2800539005,
+   "xrpl": 748206100,
+   "ethereum": 2035920911,
+   "other": 16411994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16411576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.717,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-28",
+   "total": 2821558210,
+   "xrpl": 733528563,
+   "ethereum": 2071617653,
+   "other": 16411994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16411576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.997,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-29",
+   "total": 2811558210,
+   "xrpl": 733528563,
+   "ethereum": 2061617653,
+   "other": 16411994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16411576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.09,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-11-30",
+   "total": 2807302210,
+   "xrpl": 729272563,
+   "ethereum": 2061617653,
+   "other": 16411994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16411576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.978,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-01",
+   "total": 2730179172,
+   "xrpl": 621542544,
+   "ethereum": 2092224634,
+   "other": 16411994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16411576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 22.766,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-02",
+   "total": 2844270658,
+   "xrpl": 747506852,
+   "ethereum": 2080351812,
+   "other": 16411994,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 16411576,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.281,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-03",
+   "total": 2870711933,
+   "xrpl": 786500293,
+   "ethereum": 2067006696,
+   "other": 17204944,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 17204526,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 27.397,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-04",
+   "total": 2797597717,
+   "xrpl": 718146298,
+   "ethereum": 2062246475,
+   "other": 17204944,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 17204526,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.67,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-05",
+   "total": 2802775944,
+   "xrpl": 718368215,
+   "ethereum": 2067202785,
+   "other": 17204944,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 17204526,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.631,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-06",
+   "total": 2763036944,
+   "xrpl": 699347049,
+   "ethereum": 2046485022,
+   "other": 17204873,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 17204455,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.311,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-07",
+   "total": 2752334722,
+   "xrpl": 694444827,
+   "ethereum": 2040685022,
+   "other": 17204873,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 17204455,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.231,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-08",
+   "total": 2788961193,
+   "xrpl": 708322133,
+   "ethereum": 2063570556,
+   "other": 17068504,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 17068086,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.397,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-09",
+   "total": 2877928148,
+   "xrpl": 763852036,
+   "ethereum": 2097008881,
+   "other": 17067231,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 17066813,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.542,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-10",
+   "total": 3033282767,
+   "xrpl": 822599936,
+   "ethereum": 2192516663,
+   "other": 18166168,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 18165750,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 27.119,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-11",
+   "total": 2981932768,
+   "xrpl": 801004937,
+   "ethereum": 2162511663,
+   "other": 18416168,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 18415750,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 26.862,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-12",
+   "total": 2935556793,
+   "xrpl": 736577125,
+   "ethereum": 2180563500,
+   "other": 18416168,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 18415750,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.092,
+   "source": "defillama_backfill"
+  },
+  {
+   "date": "2026-12-13",
+   "total": 2935556793,
+   "xrpl": 736577125,
+   "ethereum": 2180563500,
+   "other": 18416168,
+   "other_chains": {
+    "OP Mainnet": 143,
+    "Ink": 139,
+    "Base": 18415750,
+    "Unichain": 136
+   },
+   "xrpl_share_pct": 25.092,
+   "source": "defillama_backfill"
+  }
+ ]
+}
