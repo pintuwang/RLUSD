@@ -18,28 +18,31 @@ jobs:
       - name: Install Node.js
         uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - name: Fetch RLUSD Supply
+      - name: Fetch RLUSD Supply (total + per chain)
         env:
           # Same secret as pintuwang/Crypto — add it in:
           # Settings → Secrets and variables → Actions → COINGECKO_API_KEY
           # Leave unset to fall back to the free public endpoint.
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
-        run: |
-          npm install axios
-          node fetch-supply.js
+        # No npm dependencies: the scripts use Node 20's built-in fetch.
+        # A failed chain source writes null and keeps the run green.
+        run: node fetch-supply.js
+      - name: Verify original records are intact (Rule 0)
+        run: node verify-integrity.js
       - name: Commit Changes
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add data.json
+          git add data.json status-supply.json
           git commit -m "Update RLUSD supply data: $(date -u)" || echo "No changes to commit"
-          git push
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   deploy-pages:
     needs: update-data
     runs-on: ubuntu-latest
+    concurrency: { group: pages, cancel-in-progress: false }
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

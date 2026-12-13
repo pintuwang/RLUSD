@@ -1,0 +1,25 @@
+{
+  "2026-12-12": {
+    "xrpl_volume": 25624642,
+    "eth_volume": 77518137,
+    "xrpl_volume_share_pct": 24.844,
+    "xrpl_velocity": 0.03479,
+    "eth_velocity": 0.03555,
+    "velocity_supply_source": "defillama_backfill",
+    "xrpl_tx_count": 38998,
+    "xrpl_payment_volume": 24278148,
+    "xrpl_payment_count": 27187,
+    "xrpl_issuer_txs_scanned": 422054,
+    "xrpl_ledgers": [
+      108926045,
+      108948604
+    ],
+    "eth_transfer_count": 993,
+    "eth_blocks": [
+      26610419,
+      26617604
+    ],
+    "method": "xrpl: holder-to-holder trust-line movement (mint/burn excluded); eth: Transfer events excluding 0x0",
+    "fetched_at": "2026-12-13T13:11:50.970Z"
+  }
+}

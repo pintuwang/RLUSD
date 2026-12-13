@@ -1,0 +1,65 @@
+name: Update RLUSD Transfer Volume
+
+on:
+  schedule:
+    - cron: '30 0 * * *' # Daily 00:30 UTC: volume for the previous complete UTC day
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'UTC date to (re)compute, YYYY-MM-DD (default: yesterday)'
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  update-volume:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90  # XRPL issuer scan is ~10 min on Ripple's Clio server
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Fetch transfer volume (XRPL + Ethereum)
+        env:
+          # Optional Etherscan fallback for Ethereum logs. Add a free key in
+          # Settings → Secrets and variables → Actions → ETHERSCAN_API_KEY.
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+          VOLUME_DATE: ${{ github.event.inputs.date }}
+        # Always exits 0; a failed source writes null into volume.json.
+        run: node fetch-volume.js "$VOLUME_DATE"
+      - name: Verify original records are intact (Rule 0)
+        run: node verify-integrity.js
+      - name: Commit Changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add volume.json status-volume.json
+          git commit -m "Update RLUSD volume data: $(date -u)" || echo "No changes to commit"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  deploy-pages:
+    needs: update-volume
+    runs-on: ubuntu-latest
+    concurrency: { group: pages, cancel-in-progress: false }
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

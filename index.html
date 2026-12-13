@@ -17,7 +17,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
         body { font-family: Arial, sans-serif; margin: 20px; }
-        #supplyChart { max-width: 800px; margin-bottom: 20px; }
+        canvas { max-width: 800px; margin-bottom: 20px; }
         table { border-collapse: collapse; width: 100%; max-width: 800px; }
         th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
         th { background-color: #f2f2f2; }
@@ -31,16 +31,31 @@
         #tableInfo { font-size: 13px; color: #555; margin: 8px 0 4px; max-width: 800px; }
 
         /* Legend */
-        .legend { display: flex; gap: 20px; font-size: 13px; margin-bottom: 8px; max-width: 800px; }
+        .legend { display: flex; gap: 20px; font-size: 13px; margin-bottom: 8px; max-width: 800px; flex-wrap: wrap; }
         .legend-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
 
         /* Row colour coding */
         tr.increase td { color: #0a2a6e; font-weight: 600; }
         tr.decrease td { color: #c94f00; font-weight: 600; }
+        td.na { color: #999; font-weight: normal; }
+
+        /* Summary cards */
+        .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; max-width: 800px; margin-bottom: 20px; }
+        .card { border: 1px solid #ddd; border-radius: 6px; padding: 10px 12px; }
+        .card .label { font-size: 12px; color: #555; }
+        .card .value { font-size: 20px; font-weight: 700; margin-top: 4px; }
+        .card .sub { font-size: 11px; color: #777; margin-top: 2px; }
+        .note { font-size: 12px; color: #555; max-width: 800px; margin: -10px 0 20px; }
+        footer { font-size: 12px; color: #444; max-width: 800px; border-top: 1px solid #ddd; margin-top: 24px; padding-top: 10px; line-height: 1.5; }
+        footer table { font-size: 12px; }
+        footer td, footer th { padding: 4px 6px; }
     </style>
 </head>
 <body>
-    <h1>RLUSD Total Supply</h1>
+    <h1>RLUSD Supply Monitor</h1>
+
+    <div class="cards" id="cards"></div>
+
     <div class="slider-container">
         <div id="windowInfo"></div>
         <input type="range" id="windowSlider" min="0" step="1" value="0">
@@ -49,11 +64,26 @@
             <span>Latest ▶</span>
         </div>
     </div>
+
+    <h2>XRPL share of RLUSD</h2>
+    <canvas id="shareChart"></canvas>
+    <p class="note">Share of supply: XRPL ÷ all chains. Share of transfer volume: XRPL ÷ (XRPL + Ethereum) holder-to-holder volume; it appears from the first live volume run.</p>
+
+    <h2>Supply by chain</h2>
+    <canvas id="chainChart"></canvas>
+    <p class="note" id="chainNote"></p>
+
+    <h2>Weekly transfer volume by chain</h2>
+    <canvas id="volumeChart"></canvas>
+    <p class="note" id="volumeNote"></p>
+
+    <h2>RLUSD Total Supply</h2>
     <div class="legend">
         <span><span class="legend-dot" style="background:red;"></span> Current all-time high</span>
         <span><span class="legend-dot" style="background:hotpink;"></span> Previous all-time highs</span>
     </div>
     <canvas id="supplyChart"></canvas>
+
     <h2>Supply Change Log</h2>
     <div class="legend">
         <span><span class="legend-dot" style="background:#0a2a6e;"></span> Increase (issuance)</span>
@@ -67,153 +97,329 @@
                     <th>Date</th>
                     <th>Change</th>
                     <th>Total Supply</th>
+                    <th>XRPL</th>
+                    <th>Ethereum</th>
                 </tr>
             </thead>
             <tbody id="logBody"></tbody>
         </table>
     </div>
 
+    <footer id="footer"></footer>
+
     <script>
     const WINDOW_SIZE = 365;
+    const COLORS = { xrpl: '#1f5fbf', ethereum: '#7b5cc4', other: '#e0a800' };
 
-    fetch('data.json')
-        .then(response => response.json())
-        .then(allData => {
-            const slider = document.getElementById('windowSlider');
-            const windowInfo = document.getElementById('windowInfo');
-            const tableInfo = document.getElementById('tableInfo');
-            const tableWrapper = document.querySelector('.table-wrapper');
+    const getJson = (url, fallback) => fetch(url, { cache: 'no-store' })
+        .then(r => r.ok ? r.json() : fallback)
+        .catch(() => fallback);
 
-            // All-time-high (ATH) markers, computed across the full history so the
-            // result does not depend on the slider window.
-            // 'pink' = a day that set a new ATH but has since been beaten;
-            // 'red'  = the most recent ATH (only one at any time).
-            const athStatus = new Array(allData.length).fill(null);
-            let runningMax = allData[0].supply;
-            let lastAthIdx = -1;
-            for (let i = 1; i < allData.length; i++) {
-                if (allData[i].supply > runningMax) {
-                    runningMax = allData[i].supply;
-                    athStatus[i] = 'pink';
-                    lastAthIdx = i;
+    const fmt = v => v == null ? '—' : Math.round(v).toLocaleString();
+    const fmtM = v => v == null ? '—' : (v / 1e6).toLocaleString(undefined, { maximumFractionDigits: 1 }) + 'M';
+    const pct = (v, d = 1) => v == null ? '—' : v.toFixed(d) + '%';
+    const hasChain = r => r && r.xrpl != null && r.ethereum != null;
+
+    // Draws a dashed vertical line at the first live data point.
+    const liveMarker = {
+        id: 'liveMarker',
+        afterDatasetsDraw(chart, args, opts) {
+            const i = opts && opts.index;
+            if (i == null || i < 0 || i >= chart.data.labels.length) return;
+            const x = chart.scales.x.getPixelForValue(i);
+            const { top, bottom } = chart.chartArea;
+            const c = chart.ctx;
+            c.save();
+            c.strokeStyle = '#d00'; c.setLineDash([5, 4]); c.lineWidth = 1.5;
+            c.beginPath(); c.moveTo(x, top); c.lineTo(x, bottom); c.stroke();
+            c.setLineDash([]); c.fillStyle = '#d00'; c.font = '11px Arial';
+            c.fillText('live data →', Math.min(x + 4, chart.chartArea.right - 60), top + 12);
+            c.restore();
+        }
+    };
+
+    Promise.all([
+        fetch('data.json').then(r => r.json()),
+        getJson('backfill.json', { points: [], meta: null }),
+        getJson('volume.json', {}),
+        getJson('status-supply.json', {}),
+        getJson('status-volume.json', {}),
+    ]).then(([allData, backfill, volume, statusSupply, statusVolume]) => {
+        const status = { ...statusSupply, ...statusVolume };
+        const slider = document.getElementById('windowSlider');
+        const windowInfo = document.getElementById('windowInfo');
+        const tableInfo = document.getElementById('tableInfo');
+        const tableWrapper = document.querySelector('.table-wrapper');
+
+        // ---------- unified daily axis ----------
+        const byDate = new Map(allData.map(r => [r.date, r]));
+        const bfByDate = new Map((backfill.points || []).map(p => [p.date, p]));
+        const dates = [...new Set([...byDate.keys(), ...bfByDate.keys()])].sort();
+
+        // Chain split per date: live record when it has chain fields, else backfill.
+        const split = dates.map(d => {
+            const r = byDate.get(d);
+            if (hasChain(r)) return { ...r, src: 'live' };
+            const b = bfByDate.get(d);
+            return b ? { ...b, src: 'backfill' } : null;
+        });
+        const liveIdx = split.findIndex(s => s && s.src === 'live');
+
+        // Total supply (stored data.json value) per date.
+        const supplyAt = dates.map(d => { const r = byDate.get(d); return r && typeof r.supply === 'number' ? r.supply : null; });
+
+        // All-time-high (ATH) markers over the stored total, full history.
+        const athStatus = new Array(dates.length).fill(null);
+        let runningMax = -Infinity, lastAthIdx = -1, seenFirst = false;
+        supplyAt.forEach((s, i) => {
+            if (s == null) return;
+            if (!seenFirst) { runningMax = s; seenFirst = true; return; }
+            if (s > runningMax) { runningMax = s; athStatus[i] = 'pink'; lastAthIdx = i; }
+        });
+        if (lastAthIdx >= 0) athStatus[lastAthIdx] = 'red';
+
+        // Volume by date, aligned to the axis.
+        const volAt = dates.map(d => volume[d] || null);
+
+        let windowStart = 0;
+        const maxStart = Math.max(0, dates.length - WINDOW_SIZE);
+        slider.min = 0; slider.max = maxStart; slider.value = maxStart;
+
+        // ---------- charts ----------
+        const commonX = { title: { display: true, text: 'Date' }, ticks: { maxTicksLimit: 12 } };
+
+        const shareChart = new Chart(document.getElementById('shareChart'), {
+            type: 'line',
+            data: { labels: [], datasets: [
+                { label: 'XRPL share of supply (%)', data: [], borderColor: COLORS.xrpl, pointRadius: 0, borderWidth: 2, spanGaps: false },
+                { label: 'XRPL share of transfer volume (%)', data: [], borderColor: '#e8590c', backgroundColor: '#e8590c', pointRadius: 3, borderWidth: 2, spanGaps: true },
+            ] },
+            options: {
+                interaction: { mode: 'index', intersect: false },
+                plugins: { liveMarker: { index: null }, tooltip: { callbacks: { label: c => `${c.dataset.label}: ${c.parsed.y == null ? '—' : c.parsed.y.toFixed(2) + '%'}` } } },
+                scales: { x: commonX, y: { min: 0, title: { display: true, text: '%' } } }
+            },
+            plugins: [liveMarker]
+        });
+
+        const chainChart = new Chart(document.getElementById('chainChart'), {
+            type: 'line',
+            data: { labels: [], datasets: ['xrpl', 'ethereum', 'other'].map((k, i) => ({
+                label: k === 'xrpl' ? 'XRPL' : k === 'ethereum' ? 'Ethereum' : 'Other chains',
+                key: k, data: [], borderColor: COLORS[k], backgroundColor: COLORS[k] + '99',
+                fill: i === 0 ? 'origin' : '-1', pointRadius: 0, borderWidth: 1, spanGaps: false,
+            })) },
+            options: {
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    liveMarker: { index: null },
+                    tooltip: { callbacks: {
+                        label: c => `${c.dataset.label}: ${fmt(c.parsed.y)}`,
+                        footer: items => { const s = split[windowStart + items[0].dataIndex]; return s ? `source: ${s.src === 'live' ? 'live' : 'DefiLlama backfill'}` : ''; }
+                    } }
+                },
+                scales: { x: commonX, y: { stacked: true, title: { display: true, text: 'RLUSD' }, ticks: { callback: v => fmtM(v) } } }
+            },
+            plugins: [liveMarker]
+        });
+
+        const supplyChart = new Chart(document.getElementById('supplyChart'), {
+            type: 'line',
+            data: { labels: [], datasets: [{
+                label: 'RLUSD Total Supply',
+                data: [],
+                borderColor: 'blue',
+                fill: false,
+                spanGaps: false,
+                pointBackgroundColor: c => {
+                    const st = athStatus[windowStart + c.dataIndex];
+                    return st === 'red' ? 'red' : st === 'pink' ? 'hotpink' : 'rgba(0,0,255,0.1)';
+                },
+                pointBorderColor: c => {
+                    const st = athStatus[windowStart + c.dataIndex];
+                    return st === 'red' ? 'red' : st === 'pink' ? 'hotpink' : 'blue';
+                },
+                pointRadius: c => {
+                    const st = athStatus[windowStart + c.dataIndex];
+                    return st === 'red' ? 6 : st === 'pink' ? 4 : 3;
                 }
-            }
-            if (lastAthIdx >= 0) athStatus[lastAthIdx] = 'red';
-            let windowStart = 0;
-
-            const maxStart = Math.max(0, allData.length - WINDOW_SIZE);
-            slider.min = 0;
-            slider.max = maxStart;
-            slider.value = maxStart;
-
-            const ctx = document.getElementById('supplyChart').getContext('2d');
-            const chart = new Chart(ctx, {
-                type: 'line',
-                data: { labels: [], datasets: [{
-                    label: 'RLUSD Total Supply',
-                    data: [],
-                    borderColor: 'blue',
-                    fill: false,
-                    pointBackgroundColor: c => {
-                        const st = athStatus[windowStart + c.dataIndex];
-                        return st === 'red' ? 'red' : st === 'pink' ? 'hotpink' : 'rgba(0,0,255,0.1)';
-                    },
-                    pointBorderColor: c => {
-                        const st = athStatus[windowStart + c.dataIndex];
-                        return st === 'red' ? 'red' : st === 'pink' ? 'hotpink' : 'blue';
-                    },
-                    pointRadius: c => {
-                        const st = athStatus[windowStart + c.dataIndex];
-                        return st === 'red' ? 6 : st === 'pink' ? 4 : 3;
-                    }
-                }] },
-                options: {
-                    plugins: {
-                        tooltip: {
-                            callbacks: {
-                                afterLabel: c => {
-                                    const st = athStatus[windowStart + c.dataIndex];
-                                    return st === 'red' ? 'Current all-time high' : st === 'pink' ? 'Previous all-time high' : '';
-                                }
+            }] },
+            options: {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            afterLabel: c => {
+                                const st = athStatus[windowStart + c.dataIndex];
+                                return st === 'red' ? 'Current all-time high' : st === 'pink' ? 'Previous all-time high' : '';
                             }
                         }
-                    },
-                    scales: {
-                        x: { title: { display: true, text: 'Date' } },
-                        y: {
-                            title: { display: true, text: 'Total Supply' },
-                            ticks: { callback: value => value.toLocaleString() }
-                        }
+                    }
+                },
+                scales: {
+                    x: commonX,
+                    y: {
+                        title: { display: true, text: 'Total Supply' },
+                        ticks: { callback: value => value.toLocaleString() }
                     }
                 }
+            }
+        });
+
+        // Weekly volume: non-overlapping 7-day sums ending on the latest volume date.
+        const volDates = Object.keys(volume).sort();
+        const weeks = [];
+        if (volDates.length) {
+            const lastT = Date.parse(volDates[volDates.length - 1] + 'T00:00:00Z');
+            const firstT = Date.parse(volDates[0] + 'T00:00:00Z');
+            for (let end = lastT; end >= firstT; end -= 7 * 86400000) {
+                const start = end - 6 * 86400000;
+                const w = { label: '', xrpl: 0, eth: 0, xDays: 0, eDays: 0 };
+                for (let t = start; t <= end; t += 86400000) {
+                    const v = volume[new Date(t).toISOString().slice(0, 10)];
+                    if (!v) continue;
+                    if (v.xrpl_volume != null) { w.xrpl += v.xrpl_volume; w.xDays++; }
+                    if (v.eth_volume != null) { w.eth += v.eth_volume; w.eDays++; }
+                }
+                w.label = `${new Date(start).toISOString().slice(5, 10)}–${new Date(end).toISOString().slice(5, 10)}`;
+                weeks.unshift(w);
+            }
+        }
+        new Chart(document.getElementById('volumeChart'), {
+            type: 'bar',
+            data: { labels: weeks.map(w => w.label), datasets: [
+                { label: 'XRPL', data: weeks.map(w => w.xDays ? w.xrpl : null), backgroundColor: COLORS.xrpl },
+                { label: 'Ethereum', data: weeks.map(w => w.eDays ? w.eth : null), backgroundColor: COLORS.ethereum },
+            ] },
+            options: {
+                plugins: { tooltip: { callbacks: {
+                    label: c => `${c.dataset.label}: ${fmt(c.parsed.y)}`,
+                    footer: items => { const w = weeks[items[0].dataIndex]; return `days with data: XRPL ${w.xDays}/7, ETH ${w.eDays}/7`; }
+                } } },
+                scales: { x: { title: { display: true, text: '7-day window (UTC)' } }, y: { title: { display: true, text: 'RLUSD moved' }, ticks: { callback: v => fmtM(v) } } }
+            }
+        });
+        document.getElementById('volumeNote').textContent = volDates.length
+            ? `Volume history: ${volDates[0]} → ${volDates[volDates.length - 1]} (${volDates.length} day${volDates.length > 1 ? 's' : ''}). Partial weeks show the days available (see tooltip). Not affected by the slider.`
+            : 'No volume data yet: it starts with the first live volume run.';
+
+        // ---------- summary cards ----------
+        const latestRec = allData[allData.length - 1];
+        let lastSplitIdx = split.length - 1;
+        while (lastSplitIdx >= 0 && !(split[lastSplitIdx] && split[lastSplitIdx].xrpl_share_pct != null)) lastSplitIdx--;
+        const lastSplit = lastSplitIdx >= 0 ? split[lastSplitIdx] : null;
+        const target = lastSplit ? new Date(Date.parse(lastSplit.date + 'T00:00:00Z') - 30 * 86400000).toISOString().slice(0, 10) : null;
+        const ago = target ? split.find(s => s && s.date >= target && s.xrpl_share_pct != null) : null;
+        let v7x = 0, v7e = 0, v7n = 0;
+        volDates.slice(-7).forEach(d => {
+            const v = volume[d];
+            if (v.xrpl_volume != null && v.eth_volume != null) { v7x += v.xrpl_volume; v7e += v.eth_volume; v7n++; }
+        });
+        const cards = [
+            { label: 'Total supply', value: fmt(latestRec.supply), sub: `${latestRec.date} (CoinGecko)` },
+            { label: 'XRPL supply', value: lastSplit ? fmt(lastSplit.xrpl) : '—', sub: lastSplit ? `${lastSplit.date} (${lastSplit.src})` : '' },
+            { label: 'XRPL share of supply', value: lastSplit ? pct(lastSplit.xrpl_share_pct, 2) : '—', sub: lastSplit ? `of ${fmt(lastSplit.total)} on all chains` : '' },
+            { label: '7-day XRPL volume share', value: v7n ? pct(100 * v7x / (v7x + v7e), 1) : '—', sub: v7n ? `${v7n} day${v7n > 1 ? 's' : ''} of volume data` : 'no volume data yet' },
+            { label: '30-day change in XRPL share', value: lastSplit && ago ? `${(lastSplit.xrpl_share_pct - ago.xrpl_share_pct >= 0 ? '+' : '')}${(lastSplit.xrpl_share_pct - ago.xrpl_share_pct).toFixed(2)} pp` : '—', sub: ago ? `vs ${ago.date} (${pct(ago.xrpl_share_pct, 2)})` : '' },
+        ];
+        document.getElementById('cards').innerHTML = cards.map(c =>
+            `<div class="card"><div class="label">${c.label}</div><div class="value">${c.value}</div><div class="sub">${c.sub}</div></div>`).join('');
+
+        const bm = backfill.meta;
+        document.getElementById('chainNote').textContent = bm
+            ? `Before the red dashed line: DefiLlama daily backfill (${bm.date_range[0]} → ${bm.date_range[1]}). From it: live on-chain reads. DefiLlama's XRPL series starts ${bm.chain_first_dates && bm.chain_first_dates.XRPL}; before that the XRPL value (and so the split) is unknown and left blank, not zero.`
+            : 'Backfill not loaded.';
+
+        // ---------- render ----------
+        function render() {
+            const startIdx = parseInt(slider.value);
+            windowStart = startIdx;
+            const end = Math.min(startIdx + WINDOW_SIZE, dates.length);
+            const labels = dates.slice(startIdx, end);
+            const li = liveIdx >= startIdx && liveIdx < end ? liveIdx - startIdx : null;
+
+            shareChart.data.labels = labels;
+            shareChart.data.datasets[0].data = split.slice(startIdx, end).map(s => s ? s.xrpl_share_pct : null);
+            shareChart.data.datasets[1].data = volAt.slice(startIdx, end).map(v => v ? v.xrpl_volume_share_pct : null);
+            shareChart.options.plugins.liveMarker.index = li;
+            shareChart.update();
+
+            chainChart.data.labels = labels;
+            chainChart.data.datasets.forEach(ds => {
+                ds.data = split.slice(startIdx, end).map(s => s && s.total != null ? s[ds.key] : null);
+            });
+            chainChart.options.plugins.liveMarker.index = li;
+            chainChart.update();
+
+            supplyChart.data.labels = labels;
+            supplyChart.data.datasets[0].data = supplyAt.slice(startIdx, end);
+            supplyChart.update();
+
+            windowInfo.textContent = `Showing ${end - startIdx} days: ${dates[startIdx]} → ${dates[end - 1]}  (${allData.length} days of stored totals, ${dates.length} days incl. backfill)`;
+        }
+
+        function updateTable() {
+            const logBody = document.getElementById('logBody');
+            logBody.innerHTML = '';
+            tableInfo.textContent = `All supply changes from ${allData[0].date} → ${allData[allData.length - 1].date} — newest at top, scroll down for older data. XRPL / Ethereum columns show live chain data; "—" = not recorded for that day.`;
+
+            const rows = [];
+            let lastSupply = null;
+            allData.forEach((entry, i) => {
+                if (typeof entry.supply !== 'number') return;
+                if (lastSupply != null) {
+                    const change = entry.supply - lastSupply;
+                    if (change !== 0) rows.push({ entry, change });
+                }
+                lastSupply = entry.supply;
             });
 
-            function getWindow(startIdx) {
-                return allData.slice(startIdx, startIdx + WINDOW_SIZE);
-            }
+            rows.reverse().forEach(({ entry, change }) => {
+                const row = document.createElement('tr');
+                const isIncrease = change > 0;
+                row.className = isIncrease ? 'increase' : 'decrease';
+                const sign = isIncrease ? '+' : '−';
+                const cell = v => v == null ? '<td class="na">—</td>' : `<td>${v.toLocaleString()}</td>`;
+                row.innerHTML = `
+                    <td>${entry.date}</td>
+                    <td>${sign}${Math.abs(change).toLocaleString()}</td>
+                    <td>${entry.supply.toLocaleString()}</td>
+                    ${cell(entry.xrpl)}
+                    ${cell(entry.ethereum)}
+                `;
+                logBody.appendChild(row);
+            });
+            tableWrapper.scrollTop = 0;
+        }
 
-            function updateChart(windowData) {
-                chart.data.labels = windowData.map(d => d.date);
-                chart.data.datasets[0].data = windowData.map(d => d.supply);
-                chart.update();
-            }
+        function updateFooter() {
+            const names = {
+                coingecko: 'CoinGecko (total supply)',
+                xrpl: 'XRPL gateway_balances (XRPL supply)',
+                ethereum: 'Ethereum totalSupply() (Ethereum supply)',
+                defillama: 'DefiLlama (other chains + cross-check)',
+                xrpl_volume: 'XRPL account_tx (XRPL volume)',
+                eth_volume: 'Ethereum eth_getLogs (Ethereum volume)',
+            };
+            const t = s => s ? s.replace('T', ' ').slice(0, 16) + ' UTC' : '—';
+            const rows = Object.entries(names).map(([k, n]) => {
+                const s = status[k] || {};
+                return `<tr><td>${n}</td><td>${t(s.last_success)}</td><td>${s.last_error ? 'last attempt failed: ' + s.last_error.replace(/</g, '&lt;').slice(0, 80) : ''}</td></tr>`;
+            }).join('');
+            document.getElementById('footer').innerHTML = `
+                <p><b>Sources.</b> Total supply: CoinGecko <code>ripple-usd</code> circulating supply (the original series, unchanged).
+                XRPL supply: <code>gateway_balances</code> obligations of issuer <code>rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De</code>.
+                Ethereum supply: ERC-20 <code>totalSupply()</code> of <code>0x8292bb45bf1ee4d140127049757c2e0ff06317ed</code>.
+                Other chains (Base, OP Mainnet, Ink, Unichain…): DefiLlama stablecoin id 250, also used to cross-check (a record gets <code>check_warning</code> if our per-chain total is &gt;2% off).</p>
+                <p><b>Backfill vs live.</b> The per-chain split before the first live run comes from DefiLlama's daily history (<code>backfill.json</code>, source <code>defillama_backfill</code>${bm ? `, generated ${t(bm.generated_at)}` : ''}). From the first live run on, the split comes from our own on-chain reads (source <code>live</code>). Stored totals in <code>data.json</code> are never altered.</p>
+                <p><b>Volume.</b> XRPL: holder-to-holder RLUSD balance movement (payments, DEX and AMM trades), mints and burns excluded. Ethereum: Transfer events excluding mints/burns (0x0). Volume history starts with the first live run; it is not backfilled.</p>
+                <table><thead><tr><th>Source</th><th>Last successful fetch</th><th></th></tr></thead><tbody>${rows}</tbody></table>`;
+        }
 
-            function updateTable() {
-                const logBody = document.getElementById('logBody');
-                logBody.innerHTML = '';
-
-                const fromDate = allData[0].date;
-                const toDate = allData[allData.length - 1].date;
-                tableInfo.textContent = `All supply changes from ${fromDate} → ${toDate} — newest at top, scroll down for older data`;
-
-                const rows = [];
-                let lastSupply = allData[0].supply;
-                allData.slice(1).forEach(entry => {
-                    const change = entry.supply - lastSupply;
-                    if (change !== 0) {
-                        rows.push({ date: entry.date, change, supply: entry.supply });
-                    }
-                    lastSupply = entry.supply;
-                });
-
-                // Newest first
-                rows.reverse().forEach(({ date, change, supply }) => {
-                    const row = document.createElement('tr');
-                    const isIncrease = change > 0;
-                    row.className = isIncrease ? 'increase' : 'decrease';
-                    const sign = isIncrease ? '+' : '−';
-                    row.innerHTML = `
-                        <td>${date}</td>
-                        <td>${sign}${Math.abs(change).toLocaleString()}</td>
-                        <td>${supply.toLocaleString()}</td>
-                    `;
-                    logBody.appendChild(row);
-                });
-
-                tableWrapper.scrollTop = 0;
-            }
-
-            function updateInfo(startIdx) {
-                const endIdx = Math.min(startIdx + WINDOW_SIZE - 1, allData.length - 1);
-                const from = allData[startIdx].date;
-                const to = allData[endIdx].date;
-                const total = allData.length;
-                windowInfo.textContent = `Showing ${endIdx - startIdx + 1} days: ${from} → ${to}  (${total} days total on record)`;
-            }
-
-            function render() {
-                const startIdx = parseInt(slider.value);
-                windowStart = startIdx;
-                const windowData = getWindow(startIdx);
-                updateChart(windowData);
-                updateTable();
-                updateInfo(startIdx);
-            }
-
-            slider.addEventListener('input', render);
-            render();
-        })
-        .catch(error => console.error('Error loading data:', error));
+        slider.addEventListener('input', render);
+        render();
+        updateTable();
+        updateFooter();
+    }).catch(error => console.error('Error loading data:', error));
     </script>
 </body>
 </html>
