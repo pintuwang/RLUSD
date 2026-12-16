@@ -1,16 +1,16 @@
 {
   "xrpl_volume": {
-    "last_success": "2026-12-15T19:59:37.451Z",
-    "last_attempt": "2026-12-15T19:59:37.451Z",
+    "last_success": "2026-12-16T12:20:49.153Z",
+    "last_attempt": "2026-12-16T12:20:49.153Z",
     "last_error": null,
     "endpoint": "https://s1.ripple.com",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "eth_volume": {
-    "last_success": "2026-12-15T20:00:28.495Z",
-    "last_attempt": "2026-12-15T20:00:28.495Z",
+    "last_success": "2026-12-16T12:21:40.883Z",
+    "last_attempt": "2026-12-16T12:21:40.883Z",
     "last_error": null,
     "endpoint": "https://eth.drpc.org",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   }
 }
