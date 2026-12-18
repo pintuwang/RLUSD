@@ -2684,5 +2684,30 @@
       "other": 18913293
     },
     "check_diff_pct": 0
+  },
+  {
+    "date": "2026-12-18",
+    "supply": 2965187676,
+    "total": 2942187555,
+    "xrpl": 713766727,
+    "ethereum": 2209196560,
+    "other": 19224268,
+    "other_chains": {
+      "OP Mainnet": 143,
+      "Ink": 139,
+      "Base": 19223849,
+      "Unichain": 136
+    },
+    "xrpl_share_pct": 24.26,
+    "source": "live",
+    "fetched_at": "2026-12-18T03:13:34.192Z",
+    "xrpl_ledger": 109063542,
+    "defillama": {
+      "total": 2955187555,
+      "xrpl": 716766727,
+      "ethereum": 2219196560,
+      "other": 19224268
+    },
+    "check_diff_pct": -0.44
   }
 ]
