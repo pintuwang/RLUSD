@@ -1,24 +1,24 @@
 {
   "coingecko": {
-    "last_success": "2026-12-25T03:53:00.858Z",
-    "last_attempt": "2026-12-25T03:53:00.858Z",
+    "last_success": "2026-12-26T03:51:04.821Z",
+    "last_attempt": "2026-12-26T03:51:04.821Z",
     "last_error": null
   },
   "xrpl": {
-    "last_success": "2026-12-25T03:53:01.584Z",
-    "last_attempt": "2026-12-25T03:53:01.584Z",
+    "last_success": "2026-12-26T03:51:05.703Z",
+    "last_attempt": "2026-12-26T03:51:05.703Z",
     "last_error": null,
     "endpoint": "https://s1.ripple.com"
   },
   "ethereum": {
-    "last_success": "2026-12-25T03:53:01.720Z",
-    "last_attempt": "2026-12-25T03:53:01.720Z",
+    "last_success": "2026-12-26T03:51:05.832Z",
+    "last_attempt": "2026-12-26T03:51:05.832Z",
     "last_error": null,
     "endpoint": "https://ethereum-rpc.publicnode.com"
   },
   "defillama": {
-    "last_success": "2026-12-25T03:53:03.013Z",
-    "last_attempt": "2026-12-25T03:53:03.013Z",
+    "last_success": "2026-12-26T03:51:06.598Z",
+    "last_attempt": "2026-12-26T03:51:06.598Z",
     "last_error": null
   }
 }
