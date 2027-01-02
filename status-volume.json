@@ -1,16 +1,16 @@
 {
   "xrpl_volume": {
-    "last_success": "2027-01-01T07:39:55.757Z",
-    "last_attempt": "2027-01-01T07:39:55.757Z",
+    "last_success": "2027-01-02T07:06:16.574Z",
+    "last_attempt": "2027-01-02T07:06:16.574Z",
     "last_error": null,
     "endpoint": "https://s1.ripple.com",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "eth_volume": {
-    "last_success": "2027-01-01T07:39:57.527Z",
-    "last_attempt": "2027-01-01T07:39:57.527Z",
+    "last_success": "2027-01-02T07:06:18.521Z",
+    "last_attempt": "2027-01-02T07:06:18.521Z",
     "last_error": null,
     "endpoint": "https://ethereum-rpc.publicnode.com",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   }
 }
